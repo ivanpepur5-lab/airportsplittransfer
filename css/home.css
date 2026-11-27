@@ -259,9 +259,13 @@ body.page-home .review-score{font-family:'Inter',sans-serif; font-size:1.05rem; 
 body.page-home .review-score .review-count{font-size:0.9rem; font-weight:400; color:var(--gray);}
 body.page-home .review-stat .review-link{margin-top:2px;}
 .testi-carousel{position:relative;}
+/* No side padding or negative margin on the track: with scroll-snap, a 2px offset made the browser
+   snap the track by 2px while the page loaded, and Chrome counts any scroll as the visitor's first
+   scroll, so it stopped recording the Largest Contentful Paint (PageSpeed: NO_LCP). The first card
+   now starts exactly at the snap position, so nothing scrolls at load. */
 .testi-carousel .testi-grid{
   display:flex; gap:16px; overflow-x:auto; scroll-snap-type:x mandatory; scroll-behavior:smooth;
-  -webkit-overflow-scrolling:touch; scrollbar-width:none; padding:2px 2px 4px; margin:0 -2px;
+  -webkit-overflow-scrolling:touch; scrollbar-width:none; padding:2px 0 4px; margin:0;
 }
 .testi-carousel .testi-grid::-webkit-scrollbar{display:none;}
 body.page-home .testi-carousel .testi-grid .testi-card, body.page-home .testi-carousel .testi-grid .testi-card:nth-child(n+4){
