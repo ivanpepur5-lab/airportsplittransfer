@@ -2167,3 +2167,51 @@ footer{padding:64px 32px 28px;}
 .footer-col h3, .footer-col h4{font-size:0.8rem; letter-spacing:0.02em; text-transform:none; font-weight:600; color:rgba(255,255,255,0.7);}
 .footer-col a{font-size:0.9rem;}
 .footer-social a{border-radius:6px;}
+
+/* ============ DESTINATIONS PAGE: PHOTO TILES (same design as Popular Routes on the homepage) ============
+   Every thumbnail is 4:3, object-fit cover, 8px radius. On phones each tile becomes a compact row
+   with a 96 x 72 thumbnail. The whole tile still opens the first route (the "From Airport" link is
+   stretched over it) and the "To Airport" link stays clickable on top. */
+.dest-grid--photo{grid-template-columns:repeat(4, minmax(0,1fr)); gap:26px 22px;}
+.dest-grid--photo .dest-card{
+  display:flex; flex-direction:column; align-items:stretch; justify-content:flex-start; text-align:left;
+  min-height:0; padding:0; border:0; border-radius:0; background:none; box-shadow:none; overflow:visible; transform:none !important;
+}
+.dest-grid--photo .dest-card:hover{border:0; box-shadow:none;}
+.dest-grid--photo .dest-card-body{display:flex; flex-direction:column; flex:1; min-width:0;}
+.dest-photo{display:block; flex:none; width:100%; aspect-ratio:4 / 3; border-radius:8px; overflow:hidden; background:#dfe6ee;}
+.dest-photo picture{display:block; width:100%; height:100%;}
+.dest-photo img{display:block; width:100%; height:100%; object-fit:cover; transform:none !important;}
+.dest-grid--photo .dest-card h3{font-size:1.05rem; line-height:1.3; font-weight:600; margin:12px 0 4px; color:var(--navy);}
+.dest-grid--photo .dest-from{font-size:0.86rem; color:var(--gray); margin:0 0 10px;}
+.dest-grid--photo .dest-from span{font-weight:700; color:var(--navy); font-size:0.98rem;}
+.dest-grid--photo .dest-card-dirs{margin-top:auto; padding-top:10px; border-top:1px solid var(--line); justify-content:flex-start; gap:6px 16px;}
+.dest-grid--photo .dest-card-dirs a{
+  padding:0; border:0; border-radius:0; background:none; text-transform:none; letter-spacing:0;
+  font-size:0.86rem; font-weight:600; color:var(--navy);
+}
+.dest-grid--photo .dest-card-dirs a:hover{background:none; color:var(--cta-hover, var(--navy)); text-decoration:underline; text-underline-offset:3px;}
+.dest-grid--photo a.dest-card h3{margin:12px 0 0;}
+@media (hover:hover) and (pointer:fine){ .dest-grid--photo .dest-card:hover h3{text-decoration:underline; text-underline-offset:3px;} }
+@media (max-width:1100px){ .dest-grid--photo{grid-template-columns:repeat(3, minmax(0,1fr)); gap:24px 18px;} }
+@media (max-width:820px){ .dest-grid--photo{grid-template-columns:repeat(2, minmax(0,1fr));} }
+@media (max-width:640px){
+  .dest-grid--photo{grid-template-columns:1fr; gap:0;}
+  .dest-grid--photo .dest-card{flex-direction:row; align-items:center; gap:14px; padding:12px 0; border-bottom:1px solid var(--line);}
+  .dest-grid--photo .dest-card:last-child{border-bottom:0;}
+  .dest-grid--photo .dest-photo{flex:0 0 96px; width:96px; height:72px; align-self:flex-start;}
+  .dest-grid--photo .dest-card-body{justify-content:center; align-self:stretch;}
+  .dest-grid--photo .dest-card h3{font-size:1rem; margin:0 0 3px;}
+  .dest-grid--photo .dest-from{margin:0 0 6px;}
+  .dest-grid--photo .dest-card-dirs{border-top:0; padding-top:0;}
+}
+
+/* Destinations page: photo credits (collapsed by default) */
+.photo-credits-sec{padding-top:0;}
+.photo-credits{max-width:900px; margin:0 auto; font-size:0.82rem; color:var(--gray);}
+.photo-credits summary{cursor:pointer; font-weight:600; color:var(--navy); padding:8px 0;}
+.photo-credits p{margin:6px 0 10px; line-height:1.5;}
+.photo-credits ul{margin:0; padding-left:18px; columns:2; column-gap:28px;}
+.photo-credits li{margin:0 0 6px; break-inside:avoid; line-height:1.4; overflow-wrap:anywhere;}
+.photo-credits a{color:inherit; text-decoration:underline;}
+@media (max-width:700px){.photo-credits ul{columns:1;}}

@@ -68,7 +68,7 @@
 <link rel="manifest" href="../site.webmanifest">
 <link rel="preload" href="/assets/fonts/lexend-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../css/style.css?v=c24503306d">
+<link rel="stylesheet" href="../css/style.css?v=9b762758c7">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Početna", "item": "https://airportsplittransfer.com/hr/"}, {"@type": "ListItem", "position": 2, "name": "Odredišta", "item": "https://airportsplittransfer.com/hr/destinations"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do koliko odredišta vozite sa Zračne luke Split?", "acceptedAnswer": {"@type": "Answer", "text": "Desetke: od samog Splita do Dubrovnika i Nacionalnog parka Plitvička jezera, uz manja mjesta na obali i marine. Svoje odredište pronađite u tražilici iznad."}}, {"@type": "Question", "name": "Je li cijena ista u oba smjera?", "acceptedAnswer": {"@type": "Answer", "text": "Da. Svaka kartica iznad vodi na oba smjera, \"S aerodroma\" i \"Na aerodrom\", a cijena se računa jednako, prema točnoj adresi polazišta i odredišta."}}, {"@type": "Question", "name": "Mog odredišta nema na popisu, mogu li ipak rezervirati?", "acceptedAnswer": {"@type": "Answer", "text": "Da. Vozimo i do većine mjesta na dalmatinskoj obali kojih ovdje nema, pošaljite nam adresu i dobit ćete ponudu."}}, {"@type": "Question", "name": "Kako se računa točna cijena?", "acceptedAnswer": {"@type": "Answer", "text": "Cijena se računa odmah, prema točnoj adresi polazišta i odredišta i odabranom vozilu. Upišite podatke u obrazac na početnoj stranici i dobit ćete fiksnu cijenu."}}, {"@type": "Question", "name": "Mogu li na ovoj stranici potražiti svoje odredište?", "acceptedAnswer": {"@type": "Answer", "text": "Da, upišite ime mjesta u tražilicu iznad kartica i popis će se odmah suziti."}}]}</script>
 </head>
@@ -134,113 +134,155 @@
     <h2 class="sr-only">Odredišta</h2>
     <div class="dest-search"><input type="text" id="dest-search-input" placeholder="Potražite odredište…" autocomplete="off" aria-label="Potražite odredište…"></div>
     <p class="dest-search-empty" id="dest-search-empty">Nijedno odredište ne odgovara pretrazi.</p>
-<div class="dest-grid">
+<div class="dest-grid dest-grid--photo">
     <div class="dest-card dest-card-pair reveal">
-      <h3>Split centar / trajektna luka</h3>
-      <p class="dest-from">Od <span data-price="split:skoda">€45</span></p>
-      <div class="dest-card-dirs">
-        <a href="destinations/split.html">S aerodroma</a>
-        <a href="destinations/split.html#to-airport">Na aerodrom</a>
+      <div class="dest-photo"><picture><source srcset="../assets/dest-split-card-sm.avif 420w, ../assets/dest-split-card.avif 720w" sizes="(max-width:640px) 96px, (max-width:820px) 50vw, (max-width:1100px) 33vw, 300px" type="image/avif"><img src="../assets/dest-split-card.webp" srcset="../assets/dest-split-card-sm.webp 420w, ../assets/dest-split-card.webp 720w" sizes="(max-width:640px) 96px, (max-width:820px) 50vw, (max-width:1100px) 33vw, 300px" alt="Split centar / trajektna luka" width="720" height="480" decoding="async"></picture></div>
+      <div class="dest-card-body">
+        <h3>Split centar / trajektna luka</h3>
+        <p class="dest-from">Od <span data-price="split:skoda">€45</span></p>
+        <div class="dest-card-dirs">
+          <a href="destinations/split.html">S aerodroma</a>
+          <a href="destinations/split.html#to-airport">Na aerodrom</a>
+        </div>
       </div>
     </div>
     <div class="dest-card dest-card-pair reveal">
-      <h3>Podstrana</h3>
-      <p class="dest-from">Od <span data-price="podstrana:skoda">€45</span></p>
-      <div class="dest-card-dirs">
-        <a href="destinations/podstrana.html">S aerodroma</a>
-        <a href="destinations/podstrana.html#to-airport">Na aerodrom</a>
+      <div class="dest-photo"><picture><source srcset="../assets/dest-podstrana-card-sm.avif 420w, ../assets/dest-podstrana-card.avif 720w" sizes="(max-width:640px) 96px, (max-width:820px) 50vw, (max-width:1100px) 33vw, 300px" type="image/avif"><img src="../assets/dest-podstrana-card.webp" srcset="../assets/dest-podstrana-card-sm.webp 420w, ../assets/dest-podstrana-card.webp 720w" sizes="(max-width:640px) 96px, (max-width:820px) 50vw, (max-width:1100px) 33vw, 300px" alt="Podstrana" width="720" height="480" decoding="async"></picture></div>
+      <div class="dest-card-body">
+        <h3>Podstrana</h3>
+        <p class="dest-from">Od <span data-price="podstrana:skoda">€45</span></p>
+        <div class="dest-card-dirs">
+          <a href="destinations/podstrana.html">S aerodroma</a>
+          <a href="destinations/podstrana.html#to-airport">Na aerodrom</a>
+        </div>
       </div>
     </div>
     <div class="dest-card dest-card-pair reveal">
-      <h3>Omiš</h3>
-      <p class="dest-from">Od <span data-price="omis:skoda">€70</span></p>
-      <div class="dest-card-dirs">
-        <a href="destinations/omis.html">S aerodroma</a>
-        <a href="destinations/omis.html#to-airport">Na aerodrom</a>
+      <div class="dest-photo"><picture><source srcset="../assets/dest-omis-card-sm.avif 420w, ../assets/dest-omis-card.avif 720w" sizes="(max-width:640px) 96px, (max-width:820px) 50vw, (max-width:1100px) 33vw, 300px" type="image/avif"><img src="../assets/dest-omis-card.webp" srcset="../assets/dest-omis-card-sm.webp 420w, ../assets/dest-omis-card.webp 720w" sizes="(max-width:640px) 96px, (max-width:820px) 50vw, (max-width:1100px) 33vw, 300px" alt="Omiš" width="720" height="480" decoding="async"></picture></div>
+      <div class="dest-card-body">
+        <h3>Omiš</h3>
+        <p class="dest-from">Od <span data-price="omis:skoda">€70</span></p>
+        <div class="dest-card-dirs">
+          <a href="destinations/omis.html">S aerodroma</a>
+          <a href="destinations/omis.html#to-airport">Na aerodrom</a>
+        </div>
       </div>
     </div>
     <div class="dest-card dest-card-pair reveal">
-      <h3>Makarska</h3>
-      <p class="dest-from">Od <span data-price="makarska:skoda">€160</span></p>
-      <div class="dest-card-dirs">
-        <a href="destinations/makarska.html">S aerodroma</a>
-        <a href="destinations/makarska.html#to-airport">Na aerodrom</a>
+      <div class="dest-photo"><picture><source srcset="../assets/dest-makarska-card-sm.avif 420w, ../assets/dest-makarska-card.avif 720w" sizes="(max-width:640px) 96px, (max-width:820px) 50vw, (max-width:1100px) 33vw, 300px" type="image/avif"><img src="../assets/dest-makarska-card.webp" srcset="../assets/dest-makarska-card-sm.webp 420w, ../assets/dest-makarska-card.webp 720w" sizes="(max-width:640px) 96px, (max-width:820px) 50vw, (max-width:1100px) 33vw, 300px" alt="Makarska" width="720" height="480" decoding="async"></picture></div>
+      <div class="dest-card-body">
+        <h3>Makarska</h3>
+        <p class="dest-from">Od <span data-price="makarska:skoda">€160</span></p>
+        <div class="dest-card-dirs">
+          <a href="destinations/makarska.html">S aerodroma</a>
+          <a href="destinations/makarska.html#to-airport">Na aerodrom</a>
+        </div>
       </div>
     </div>
     <div class="dest-card dest-card-pair reveal">
-      <h3>Brela</h3>
-      <p class="dest-from">Od <span data-price="brela:skoda">€140</span></p>
-      <div class="dest-card-dirs">
-        <a href="destinations/brela.html">S aerodroma</a>
-        <a href="destinations/brela.html#to-airport">Na aerodrom</a>
+      <div class="dest-photo"><picture><source srcset="../assets/dest-brela-card-sm.avif 420w, ../assets/dest-brela-card.avif 720w" sizes="(max-width:640px) 96px, (max-width:820px) 50vw, (max-width:1100px) 33vw, 300px" type="image/avif"><img src="../assets/dest-brela-card.webp" srcset="../assets/dest-brela-card-sm.webp 420w, ../assets/dest-brela-card.webp 720w" sizes="(max-width:640px) 96px, (max-width:820px) 50vw, (max-width:1100px) 33vw, 300px" alt="Brela" width="720" height="480" loading="lazy" decoding="async"></picture></div>
+      <div class="dest-card-body">
+        <h3>Brela</h3>
+        <p class="dest-from">Od <span data-price="brela:skoda">€140</span></p>
+        <div class="dest-card-dirs">
+          <a href="destinations/brela.html">S aerodroma</a>
+          <a href="destinations/brela.html#to-airport">Na aerodrom</a>
+        </div>
       </div>
     </div>
     <div class="dest-card dest-card-pair reveal">
-      <h3>Baška Voda</h3>
-      <p class="dest-from">Od <span data-price="baskavoda:skoda">€145</span></p>
-      <div class="dest-card-dirs">
-        <a href="destinations/baskavoda.html">S aerodroma</a>
-        <a href="destinations/baskavoda.html#to-airport">Na aerodrom</a>
+      <div class="dest-photo"><picture><source srcset="../assets/dest-baskavoda-card-sm.avif 420w, ../assets/dest-baskavoda-card.avif 720w" sizes="(max-width:640px) 96px, (max-width:820px) 50vw, (max-width:1100px) 33vw, 300px" type="image/avif"><img src="../assets/dest-baskavoda-card.webp" srcset="../assets/dest-baskavoda-card-sm.webp 420w, ../assets/dest-baskavoda-card.webp 720w" sizes="(max-width:640px) 96px, (max-width:820px) 50vw, (max-width:1100px) 33vw, 300px" alt="Baška Voda" width="720" height="540" loading="lazy" decoding="async"></picture></div>
+      <div class="dest-card-body">
+        <h3>Baška Voda</h3>
+        <p class="dest-from">Od <span data-price="baskavoda:skoda">€145</span></p>
+        <div class="dest-card-dirs">
+          <a href="destinations/baskavoda.html">S aerodroma</a>
+          <a href="destinations/baskavoda.html#to-airport">Na aerodrom</a>
+        </div>
       </div>
     </div>
     <div class="dest-card dest-card-pair reveal">
-      <h3>Šibenik</h3>
-      <p class="dest-from">Od <span data-price="sibenik:skoda">€90</span></p>
-      <div class="dest-card-dirs">
-        <a href="destinations/sibenik.html">S aerodroma</a>
-        <a href="destinations/sibenik.html#to-airport">Na aerodrom</a>
+      <div class="dest-photo"><picture><source srcset="../assets/dest-sibenik-card-sm.avif 420w, ../assets/dest-sibenik-card.avif 720w" sizes="(max-width:640px) 96px, (max-width:820px) 50vw, (max-width:1100px) 33vw, 300px" type="image/avif"><img src="../assets/dest-sibenik-card.webp" srcset="../assets/dest-sibenik-card-sm.webp 420w, ../assets/dest-sibenik-card.webp 720w" sizes="(max-width:640px) 96px, (max-width:820px) 50vw, (max-width:1100px) 33vw, 300px" alt="Šibenik" width="720" height="540" loading="lazy" decoding="async"></picture></div>
+      <div class="dest-card-body">
+        <h3>Šibenik</h3>
+        <p class="dest-from">Od <span data-price="sibenik:skoda">€90</span></p>
+        <div class="dest-card-dirs">
+          <a href="destinations/sibenik.html">S aerodroma</a>
+          <a href="destinations/sibenik.html#to-airport">Na aerodrom</a>
+        </div>
       </div>
     </div>
     <div class="dest-card dest-card-pair reveal">
-      <h3>Vodice</h3>
-      <p class="dest-from">Od <span data-price="vodice:skoda">€110</span></p>
-      <div class="dest-card-dirs">
-        <a href="destinations/vodice.html">S aerodroma</a>
-        <a href="destinations/vodice.html#to-airport">Na aerodrom</a>
+      <div class="dest-photo"><picture><source srcset="../assets/dest-vodice-card-sm.avif 420w, ../assets/dest-vodice-card.avif 720w" sizes="(max-width:640px) 96px, (max-width:820px) 50vw, (max-width:1100px) 33vw, 300px" type="image/avif"><img src="../assets/dest-vodice-card.webp" srcset="../assets/dest-vodice-card-sm.webp 420w, ../assets/dest-vodice-card.webp 720w" sizes="(max-width:640px) 96px, (max-width:820px) 50vw, (max-width:1100px) 33vw, 300px" alt="Vodice" width="720" height="540" loading="lazy" decoding="async"></picture></div>
+      <div class="dest-card-body">
+        <h3>Vodice</h3>
+        <p class="dest-from">Od <span data-price="vodice:skoda">€110</span></p>
+        <div class="dest-card-dirs">
+          <a href="destinations/vodice.html">S aerodroma</a>
+          <a href="destinations/vodice.html#to-airport">Na aerodrom</a>
+        </div>
       </div>
     </div>
     <div class="dest-card dest-card-pair reveal">
-      <h3>Zadar</h3>
-      <p class="dest-from">Od <span data-price="zadar:skoda">€200</span></p>
-      <div class="dest-card-dirs">
-        <a href="destinations/zadar.html">S aerodroma</a>
-        <a href="destinations/zadar.html#to-airport">Na aerodrom</a>
+      <div class="dest-photo"><picture><source srcset="../assets/dest-zadar-card-sm.avif 420w, ../assets/dest-zadar-card.avif 720w" sizes="(max-width:640px) 96px, (max-width:820px) 50vw, (max-width:1100px) 33vw, 300px" type="image/avif"><img src="../assets/dest-zadar-card.webp" srcset="../assets/dest-zadar-card-sm.webp 420w, ../assets/dest-zadar-card.webp 720w" sizes="(max-width:640px) 96px, (max-width:820px) 50vw, (max-width:1100px) 33vw, 300px" alt="Zadar" width="720" height="480" loading="lazy" decoding="async"></picture></div>
+      <div class="dest-card-body">
+        <h3>Zadar</h3>
+        <p class="dest-from">Od <span data-price="zadar:skoda">€200</span></p>
+        <div class="dest-card-dirs">
+          <a href="destinations/zadar.html">S aerodroma</a>
+          <a href="destinations/zadar.html#to-airport">Na aerodrom</a>
+        </div>
       </div>
     </div>
     <div class="dest-card dest-card-pair reveal">
-      <h3>Plitvička jezera</h3>
-      <div class="dest-card-dirs">
-        <a href="destinations/plitvice.html">S aerodroma</a>
-        <a href="destinations/plitvice.html#to-airport">Na aerodrom</a>
+      <div class="dest-photo"><picture><source srcset="../assets/daytrips-plitvice-hero-card-sm.avif 420w, ../assets/daytrips-plitvice-hero-card.avif 900w" sizes="(max-width:640px) 96px, (max-width:820px) 50vw, (max-width:1100px) 33vw, 300px" type="image/avif"><img src="../assets/daytrips-plitvice-hero-card.webp" srcset="../assets/daytrips-plitvice-hero-card-sm.webp 420w, ../assets/daytrips-plitvice-hero-card.webp 900w" sizes="(max-width:640px) 96px, (max-width:820px) 50vw, (max-width:1100px) 33vw, 300px" alt="Plitvička jezera" width="900" height="675" loading="lazy" decoding="async"></picture></div>
+      <div class="dest-card-body">
+        <h3>Plitvička jezera</h3>
+        <div class="dest-card-dirs">
+          <a href="destinations/plitvice.html">S aerodroma</a>
+          <a href="destinations/plitvice.html#to-airport">Na aerodrom</a>
+        </div>
       </div>
     </div>
     <div class="dest-card dest-card-pair reveal">
-      <h3>Dubrovnik</h3>
-      <p class="dest-from">Od <span data-price="dubrovnik:skoda">€365</span></p>
-      <div class="dest-card-dirs">
-        <a href="destinations/dubrovnik.html">S aerodroma</a>
-        <a href="destinations/dubrovnik.html#to-airport">Na aerodrom</a>
+      <div class="dest-photo"><picture><source srcset="../assets/dest-dubrovnik-card-sm.avif 420w, ../assets/dest-dubrovnik-card.avif 720w" sizes="(max-width:640px) 96px, (max-width:820px) 50vw, (max-width:1100px) 33vw, 300px" type="image/avif"><img src="../assets/dest-dubrovnik-card.webp" srcset="../assets/dest-dubrovnik-card-sm.webp 420w, ../assets/dest-dubrovnik-card.webp 720w" sizes="(max-width:640px) 96px, (max-width:820px) 50vw, (max-width:1100px) 33vw, 300px" alt="Dubrovnik" width="720" height="480" loading="lazy" decoding="async"></picture></div>
+      <div class="dest-card-body">
+        <h3>Dubrovnik</h3>
+        <p class="dest-from">Od <span data-price="dubrovnik:skoda">€365</span></p>
+        <div class="dest-card-dirs">
+          <a href="destinations/dubrovnik.html">S aerodroma</a>
+          <a href="destinations/dubrovnik.html#to-airport">Na aerodrom</a>
+        </div>
       </div>
     </div>
     <div class="dest-card dest-card-pair reveal">
-      <h3>Trogir</h3>
-      <p class="dest-from">Od <span data-price="trogir:skoda">€45</span></p>
-      <div class="dest-card-dirs">
-        <a href="destinations/trogir.html">S aerodroma</a>
-        <a href="destinations/trogir.html#to-airport">Na aerodrom</a>
+      <div class="dest-photo"><picture><source srcset="../assets/dest-trogir-card-sm.avif 420w, ../assets/dest-trogir-card.avif 720w" sizes="(max-width:640px) 96px, (max-width:820px) 50vw, (max-width:1100px) 33vw, 300px" type="image/avif"><img src="../assets/dest-trogir-card.webp" srcset="../assets/dest-trogir-card-sm.webp 420w, ../assets/dest-trogir-card.webp 720w" sizes="(max-width:640px) 96px, (max-width:820px) 50vw, (max-width:1100px) 33vw, 300px" alt="Trogir" width="720" height="480" loading="lazy" decoding="async"></picture></div>
+      <div class="dest-card-body">
+        <h3>Trogir</h3>
+        <p class="dest-from">Od <span data-price="trogir:skoda">€45</span></p>
+        <div class="dest-card-dirs">
+          <a href="destinations/trogir.html">S aerodroma</a>
+          <a href="destinations/trogir.html#to-airport">Na aerodrom</a>
+        </div>
       </div>
     </div>
     <div class="dest-card dest-card-pair reveal">
-      <h3>Primošten</h3>
-      <div class="dest-card-dirs">
-        <a href="destinations/primosten.html">S aerodroma</a>
-        <a href="destinations/primosten.html#to-airport">Na aerodrom</a>
+      <div class="dest-photo"><picture><source srcset="../assets/dest-primosten-card-sm.avif 420w, ../assets/dest-primosten-card.avif 720w" sizes="(max-width:640px) 96px, (max-width:820px) 50vw, (max-width:1100px) 33vw, 300px" type="image/avif"><img src="../assets/dest-primosten-card.webp" srcset="../assets/dest-primosten-card-sm.webp 420w, ../assets/dest-primosten-card.webp 720w" sizes="(max-width:640px) 96px, (max-width:820px) 50vw, (max-width:1100px) 33vw, 300px" alt="Primošten" width="720" height="540" loading="lazy" decoding="async"></picture></div>
+      <div class="dest-card-body">
+        <h3>Primošten</h3>
+        <div class="dest-card-dirs">
+          <a href="destinations/primosten.html">S aerodroma</a>
+          <a href="destinations/primosten.html#to-airport">Na aerodrom</a>
+        </div>
       </div>
     </div>
     <div class="dest-card dest-card-pair reveal">
-      <h3>Kaštela</h3>
-      <div class="dest-card-dirs">
-        <a href="destinations/kastela.html">S aerodroma</a>
+      <div class="dest-photo"><picture><source srcset="../assets/dest-kastela-card-sm.avif 420w, ../assets/dest-kastela-card.avif 720w" sizes="(max-width:640px) 96px, (max-width:820px) 50vw, (max-width:1100px) 33vw, 300px" type="image/avif"><img src="../assets/dest-kastela-card.webp" srcset="../assets/dest-kastela-card-sm.webp 420w, ../assets/dest-kastela-card.webp 720w" sizes="(max-width:640px) 96px, (max-width:820px) 50vw, (max-width:1100px) 33vw, 300px" alt="Kaštela" width="720" height="540" loading="lazy" decoding="async"></picture></div>
+      <div class="dest-card-body">
+        <h3>Kaštela</h3>
+        <div class="dest-card-dirs">
+          <a href="destinations/kastela.html">S aerodroma</a>
+        </div>
       </div>
     </div>
 
@@ -251,164 +293,230 @@
       <h2>Manja mjesta i marine</h2>
       <p>Mirnija mjesta na obali, charter baze i zaseoci na istim rutama: do svakog privatni transfer sa Zračne luke Split po fiksnoj cijeni.</p>
     </div>
-    <div class="dest-grid">
+    <div class="dest-grid dest-grid--photo">
     <div class="dest-card dest-card-pair reveal">
-      <h3>Rogoznica</h3>
-      <p class="dest-from">Od <span data-price="rogoznica:skoda">€55</span></p>
-      <div class="dest-card-dirs">
-        <a href="destinations/rogoznica.html">S aerodroma</a>
-        <a href="destinations/rogoznica.html#to-airport">Na aerodrom</a>
+      <div class="dest-photo"><picture><source srcset="../assets/dest-rogoznica-card-sm.avif 420w, ../assets/dest-rogoznica-card.avif 720w" sizes="(max-width:640px) 96px, (max-width:820px) 50vw, (max-width:1100px) 33vw, 300px" type="image/avif"><img src="../assets/dest-rogoznica-card.webp" srcset="../assets/dest-rogoznica-card-sm.webp 420w, ../assets/dest-rogoznica-card.webp 720w" sizes="(max-width:640px) 96px, (max-width:820px) 50vw, (max-width:1100px) 33vw, 300px" alt="Rogoznica" width="720" height="540" loading="lazy" decoding="async"></picture></div>
+      <div class="dest-card-body">
+        <h3>Rogoznica</h3>
+        <p class="dest-from">Od <span data-price="rogoznica:skoda">€55</span></p>
+        <div class="dest-card-dirs">
+          <a href="destinations/rogoznica.html">S aerodroma</a>
+          <a href="destinations/rogoznica.html#to-airport">Na aerodrom</a>
+        </div>
       </div>
     </div>
     <div class="dest-card dest-card-pair reveal">
-      <h3>Ražanj</h3>
-      <p class="dest-from">Od <span data-price="razanj:skoda">€55</span></p>
-      <div class="dest-card-dirs">
-        <a href="destinations/razanj.html">S aerodroma</a>
-        <a href="destinations/razanj.html#to-airport">Na aerodrom</a>
+      <div class="dest-photo"><picture><source srcset="../assets/dest-razanj-card-sm.avif 420w, ../assets/dest-razanj-card.avif 720w" sizes="(max-width:640px) 96px, (max-width:820px) 50vw, (max-width:1100px) 33vw, 300px" type="image/avif"><img src="../assets/dest-razanj-card.webp" srcset="../assets/dest-razanj-card-sm.webp 420w, ../assets/dest-razanj-card.webp 720w" sizes="(max-width:640px) 96px, (max-width:820px) 50vw, (max-width:1100px) 33vw, 300px" alt="Ražanj" width="720" height="540" loading="lazy" decoding="async"></picture></div>
+      <div class="dest-card-body">
+        <h3>Ražanj</h3>
+        <p class="dest-from">Od <span data-price="razanj:skoda">€55</span></p>
+        <div class="dest-card-dirs">
+          <a href="destinations/razanj.html">S aerodroma</a>
+          <a href="destinations/razanj.html#to-airport">Na aerodrom</a>
+        </div>
       </div>
     </div>
     <div class="dest-card dest-card-pair reveal">
-      <h3>Grebaštica</h3>
-      <p class="dest-from">Od <span data-price="grebastica:skoda">€80</span></p>
-      <div class="dest-card-dirs">
-        <a href="destinations/grebastica.html">S aerodroma</a>
-        <a href="destinations/grebastica.html#to-airport">Na aerodrom</a>
+      <div class="dest-photo"><picture><source srcset="../assets/dest-grebastica-card-sm.avif 420w, ../assets/dest-grebastica-card.avif 720w" sizes="(max-width:640px) 96px, (max-width:820px) 50vw, (max-width:1100px) 33vw, 300px" type="image/avif"><img src="../assets/dest-grebastica-card.webp" srcset="../assets/dest-grebastica-card-sm.webp 420w, ../assets/dest-grebastica-card.webp 720w" sizes="(max-width:640px) 96px, (max-width:820px) 50vw, (max-width:1100px) 33vw, 300px" alt="Grebaštica" width="720" height="540" loading="lazy" decoding="async"></picture></div>
+      <div class="dest-card-body">
+        <h3>Grebaštica</h3>
+        <p class="dest-from">Od <span data-price="grebastica:skoda">€80</span></p>
+        <div class="dest-card-dirs">
+          <a href="destinations/grebastica.html">S aerodroma</a>
+          <a href="destinations/grebastica.html#to-airport">Na aerodrom</a>
+        </div>
       </div>
     </div>
     <div class="dest-card dest-card-pair reveal">
-      <h3>Vinišće</h3>
-      <p class="dest-from">Od <span data-price="viniste:skoda">€45</span></p>
-      <div class="dest-card-dirs">
-        <a href="destinations/viniste.html">S aerodroma</a>
-        <a href="destinations/viniste.html#to-airport">Na aerodrom</a>
+      <div class="dest-photo"><picture><source srcset="../assets/dest-viniste-card-sm.avif 420w, ../assets/dest-viniste-card.avif 720w" sizes="(max-width:640px) 96px, (max-width:820px) 50vw, (max-width:1100px) 33vw, 300px" type="image/avif"><img src="../assets/dest-viniste-card.webp" srcset="../assets/dest-viniste-card-sm.webp 420w, ../assets/dest-viniste-card.webp 720w" sizes="(max-width:640px) 96px, (max-width:820px) 50vw, (max-width:1100px) 33vw, 300px" alt="Vinišće" width="720" height="540" loading="lazy" decoding="async"></picture></div>
+      <div class="dest-card-body">
+        <h3>Vinišće</h3>
+        <p class="dest-from">Od <span data-price="viniste:skoda">€45</span></p>
+        <div class="dest-card-dirs">
+          <a href="destinations/viniste.html">S aerodroma</a>
+          <a href="destinations/viniste.html#to-airport">Na aerodrom</a>
+        </div>
       </div>
     </div>
     <div class="dest-card dest-card-pair reveal">
-      <h3>Seget Donji</h3>
-      <p class="dest-from">Od <span data-price="segetdonji:skoda">€45</span></p>
-      <div class="dest-card-dirs">
-        <a href="destinations/segetdonji.html">S aerodroma</a>
-        <a href="destinations/segetdonji.html#to-airport">Na aerodrom</a>
+      <div class="dest-photo"><picture><source srcset="../assets/dest-segetdonji-card-sm.avif 420w, ../assets/dest-segetdonji-card.avif 720w" sizes="(max-width:640px) 96px, (max-width:820px) 50vw, (max-width:1100px) 33vw, 300px" type="image/avif"><img src="../assets/dest-segetdonji-card.webp" srcset="../assets/dest-segetdonji-card-sm.webp 420w, ../assets/dest-segetdonji-card.webp 720w" sizes="(max-width:640px) 96px, (max-width:820px) 50vw, (max-width:1100px) 33vw, 300px" alt="Seget Donji" width="720" height="540" loading="lazy" decoding="async"></picture></div>
+      <div class="dest-card-body">
+        <h3>Seget Donji</h3>
+        <p class="dest-from">Od <span data-price="segetdonji:skoda">€45</span></p>
+        <div class="dest-card-dirs">
+          <a href="destinations/segetdonji.html">S aerodroma</a>
+          <a href="destinations/segetdonji.html#to-airport">Na aerodrom</a>
+        </div>
       </div>
     </div>
     <div class="dest-card dest-card-pair reveal">
-      <h3>Pisak</h3>
-      <p class="dest-from">Od <span data-price="pisak:skoda">€100</span></p>
-      <div class="dest-card-dirs">
-        <a href="destinations/pisak.html">S aerodroma</a>
-        <a href="destinations/pisak.html#to-airport">Na aerodrom</a>
+      <div class="dest-photo"><picture><source srcset="../assets/dest-pisak-card-sm.avif 420w, ../assets/dest-pisak-card.avif 720w" sizes="(max-width:640px) 96px, (max-width:820px) 50vw, (max-width:1100px) 33vw, 300px" type="image/avif"><img src="../assets/dest-pisak-card.webp" srcset="../assets/dest-pisak-card-sm.webp 420w, ../assets/dest-pisak-card.webp 720w" sizes="(max-width:640px) 96px, (max-width:820px) 50vw, (max-width:1100px) 33vw, 300px" alt="Pisak" width="720" height="540" loading="lazy" decoding="async"></picture></div>
+      <div class="dest-card-body">
+        <h3>Pisak</h3>
+        <p class="dest-from">Od <span data-price="pisak:skoda">€100</span></p>
+        <div class="dest-card-dirs">
+          <a href="destinations/pisak.html">S aerodroma</a>
+          <a href="destinations/pisak.html#to-airport">Na aerodrom</a>
+        </div>
       </div>
     </div>
     <div class="dest-card dest-card-pair reveal">
-      <h3>Marušići</h3>
-      <p class="dest-from">Od <span data-price="marusici:skoda">€95</span></p>
-      <div class="dest-card-dirs">
-        <a href="destinations/marusici.html">S aerodroma</a>
-        <a href="destinations/marusici.html#to-airport">Na aerodrom</a>
+      <div class="dest-photo"><picture><source srcset="../assets/dest-marusici-card-sm.avif 420w, ../assets/dest-marusici-card.avif 720w" sizes="(max-width:640px) 96px, (max-width:820px) 50vw, (max-width:1100px) 33vw, 300px" type="image/avif"><img src="../assets/dest-marusici-card.webp" srcset="../assets/dest-marusici-card-sm.webp 420w, ../assets/dest-marusici-card.webp 720w" sizes="(max-width:640px) 96px, (max-width:820px) 50vw, (max-width:1100px) 33vw, 300px" alt="Marušići" width="720" height="540" loading="lazy" decoding="async"></picture></div>
+      <div class="dest-card-body">
+        <h3>Marušići</h3>
+        <p class="dest-from">Od <span data-price="marusici:skoda">€95</span></p>
+        <div class="dest-card-dirs">
+          <a href="destinations/marusici.html">S aerodroma</a>
+          <a href="destinations/marusici.html#to-airport">Na aerodrom</a>
+        </div>
       </div>
     </div>
     <div class="dest-card dest-card-pair reveal">
-      <h3>Promajna</h3>
-      <p class="dest-from">Od <span data-price="promajna:skoda">€150</span></p>
-      <div class="dest-card-dirs">
-        <a href="destinations/promajna.html">S aerodroma</a>
-        <a href="destinations/promajna.html#to-airport">Na aerodrom</a>
+      <div class="dest-photo"><picture><source srcset="../assets/dest-promajna-card-sm.avif 420w, ../assets/dest-promajna-card.avif 720w" sizes="(max-width:640px) 96px, (max-width:820px) 50vw, (max-width:1100px) 33vw, 300px" type="image/avif"><img src="../assets/dest-promajna-card.webp" srcset="../assets/dest-promajna-card-sm.webp 420w, ../assets/dest-promajna-card.webp 720w" sizes="(max-width:640px) 96px, (max-width:820px) 50vw, (max-width:1100px) 33vw, 300px" alt="Promajna" width="720" height="540" loading="lazy" decoding="async"></picture></div>
+      <div class="dest-card-body">
+        <h3>Promajna</h3>
+        <p class="dest-from">Od <span data-price="promajna:skoda">€150</span></p>
+        <div class="dest-card-dirs">
+          <a href="destinations/promajna.html">S aerodroma</a>
+          <a href="destinations/promajna.html#to-airport">Na aerodrom</a>
+        </div>
       </div>
     </div>
     <div class="dest-card dest-card-pair reveal">
-      <h3>Tučepi</h3>
-      <p class="dest-from">Od <span data-price="tucepi:skoda">€165</span></p>
-      <div class="dest-card-dirs">
-        <a href="destinations/tucepi.html">S aerodroma</a>
-        <a href="destinations/tucepi.html#to-airport">Na aerodrom</a>
+      <div class="dest-photo"><picture><source srcset="../assets/dest-tucepi-card-sm.avif 420w, ../assets/dest-tucepi-card.avif 720w" sizes="(max-width:640px) 96px, (max-width:820px) 50vw, (max-width:1100px) 33vw, 300px" type="image/avif"><img src="../assets/dest-tucepi-card.webp" srcset="../assets/dest-tucepi-card-sm.webp 420w, ../assets/dest-tucepi-card.webp 720w" sizes="(max-width:640px) 96px, (max-width:820px) 50vw, (max-width:1100px) 33vw, 300px" alt="Tučepi" width="720" height="540" loading="lazy" decoding="async"></picture></div>
+      <div class="dest-card-body">
+        <h3>Tučepi</h3>
+        <p class="dest-from">Od <span data-price="tucepi:skoda">€165</span></p>
+        <div class="dest-card-dirs">
+          <a href="destinations/tucepi.html">S aerodroma</a>
+          <a href="destinations/tucepi.html#to-airport">Na aerodrom</a>
+        </div>
       </div>
     </div>
     <div class="dest-card dest-card-pair reveal">
-      <h3>Živogošće</h3>
-      <p class="dest-from">Od <span data-price="zivogosce:skoda">€185</span></p>
-      <div class="dest-card-dirs">
-        <a href="destinations/zivogosce.html">S aerodroma</a>
-        <a href="destinations/zivogosce.html#to-airport">Na aerodrom</a>
+      <div class="dest-photo"><picture><source srcset="../assets/dest-zivogosce-card-sm.avif 420w, ../assets/dest-zivogosce-card.avif 720w" sizes="(max-width:640px) 96px, (max-width:820px) 50vw, (max-width:1100px) 33vw, 300px" type="image/avif"><img src="../assets/dest-zivogosce-card.webp" srcset="../assets/dest-zivogosce-card-sm.webp 420w, ../assets/dest-zivogosce-card.webp 720w" sizes="(max-width:640px) 96px, (max-width:820px) 50vw, (max-width:1100px) 33vw, 300px" alt="Živogošće" width="720" height="540" loading="lazy" decoding="async"></picture></div>
+      <div class="dest-card-body">
+        <h3>Živogošće</h3>
+        <p class="dest-from">Od <span data-price="zivogosce:skoda">€185</span></p>
+        <div class="dest-card-dirs">
+          <a href="destinations/zivogosce.html">S aerodroma</a>
+          <a href="destinations/zivogosce.html#to-airport">Na aerodrom</a>
+        </div>
       </div>
     </div>
     <div class="dest-card dest-card-pair reveal">
-      <h3>Podgora</h3>
-      <p class="dest-from">Od <span data-price="podgora:skoda">€170</span></p>
-      <div class="dest-card-dirs">
-        <a href="destinations/podgora.html">S aerodroma</a>
-        <a href="destinations/podgora.html#to-airport">Na aerodrom</a>
+      <div class="dest-photo"><picture><source srcset="../assets/dest-podgora-card-sm.avif 420w, ../assets/dest-podgora-card.avif 720w" sizes="(max-width:640px) 96px, (max-width:820px) 50vw, (max-width:1100px) 33vw, 300px" type="image/avif"><img src="../assets/dest-podgora-card.webp" srcset="../assets/dest-podgora-card-sm.webp 420w, ../assets/dest-podgora-card.webp 720w" sizes="(max-width:640px) 96px, (max-width:820px) 50vw, (max-width:1100px) 33vw, 300px" alt="Podgora" width="720" height="540" loading="lazy" decoding="async"></picture></div>
+      <div class="dest-card-body">
+        <h3>Podgora</h3>
+        <p class="dest-from">Od <span data-price="podgora:skoda">€170</span></p>
+        <div class="dest-card-dirs">
+          <a href="destinations/podgora.html">S aerodroma</a>
+          <a href="destinations/podgora.html#to-airport">Na aerodrom</a>
+        </div>
       </div>
     </div>
     <div class="dest-card dest-card-pair reveal">
-      <h3>Murter</h3>
-      <p class="dest-from">Od <span data-price="murter:skoda">€155</span></p>
-      <div class="dest-card-dirs">
-        <a href="destinations/murter.html">S aerodroma</a>
-        <a href="destinations/murter.html#to-airport">Na aerodrom</a>
+      <div class="dest-photo"><picture><source srcset="../assets/dest-murter-card-sm.avif 420w, ../assets/dest-murter-card.avif 720w" sizes="(max-width:640px) 96px, (max-width:820px) 50vw, (max-width:1100px) 33vw, 300px" type="image/avif"><img src="../assets/dest-murter-card.webp" srcset="../assets/dest-murter-card-sm.webp 420w, ../assets/dest-murter-card.webp 720w" sizes="(max-width:640px) 96px, (max-width:820px) 50vw, (max-width:1100px) 33vw, 300px" alt="Murter" width="720" height="540" loading="lazy" decoding="async"></picture></div>
+      <div class="dest-card-body">
+        <h3>Murter</h3>
+        <p class="dest-from">Od <span data-price="murter:skoda">€155</span></p>
+        <div class="dest-card-dirs">
+          <a href="destinations/murter.html">S aerodroma</a>
+          <a href="destinations/murter.html#to-airport">Na aerodrom</a>
+        </div>
       </div>
     </div>
     <div class="dest-card dest-card-pair reveal">
-      <h3>Biograd na Moru</h3>
-      <p class="dest-from">Od <span data-price="biograd:skoda">€170</span></p>
-      <div class="dest-card-dirs">
-        <a href="destinations/biograd.html">S aerodroma</a>
-        <a href="destinations/biograd.html#to-airport">Na aerodrom</a>
+      <div class="dest-photo"><picture><source srcset="../assets/dest-biograd-card-sm.avif 420w, ../assets/dest-biograd-card.avif 720w" sizes="(max-width:640px) 96px, (max-width:820px) 50vw, (max-width:1100px) 33vw, 300px" type="image/avif"><img src="../assets/dest-biograd-card.webp" srcset="../assets/dest-biograd-card-sm.webp 420w, ../assets/dest-biograd-card.webp 720w" sizes="(max-width:640px) 96px, (max-width:820px) 50vw, (max-width:1100px) 33vw, 300px" alt="Biograd na Moru" width="720" height="540" loading="lazy" decoding="async"></picture></div>
+      <div class="dest-card-body">
+        <h3>Biograd na Moru</h3>
+        <p class="dest-from">Od <span data-price="biograd:skoda">€170</span></p>
+        <div class="dest-card-dirs">
+          <a href="destinations/biograd.html">S aerodroma</a>
+          <a href="destinations/biograd.html#to-airport">Na aerodrom</a>
+        </div>
       </div>
     </div>
 
     <div class="dest-card dest-card-pair reveal">
-      <h3>ACI Marina Split</h3>
-      <div class="dest-card-dirs">
-        <a href="destinations/aci-marina-split.html">S aerodroma</a>
+      <div class="dest-photo"><picture><source srcset="../assets/dest-aci-marina-split-card-sm.avif 420w, ../assets/dest-aci-marina-split-card.avif 720w" sizes="(max-width:640px) 96px, (max-width:820px) 50vw, (max-width:1100px) 33vw, 300px" type="image/avif"><img src="../assets/dest-aci-marina-split-card.webp" srcset="../assets/dest-aci-marina-split-card-sm.webp 420w, ../assets/dest-aci-marina-split-card.webp 720w" sizes="(max-width:640px) 96px, (max-width:820px) 50vw, (max-width:1100px) 33vw, 300px" alt="ACI Marina Split" width="720" height="540" loading="lazy" decoding="async"></picture></div>
+      <div class="dest-card-body">
+        <h3>ACI Marina Split</h3>
+        <div class="dest-card-dirs">
+          <a href="destinations/aci-marina-split.html">S aerodroma</a>
+        </div>
       </div>
     </div>
     <div class="dest-card dest-card-pair reveal">
-      <h3>ACI Marina Trogir</h3>
-      <div class="dest-card-dirs">
-        <a href="destinations/aci-marina-trogir.html">S aerodroma</a>
+      <div class="dest-photo"><picture><source srcset="../assets/dest-aci-marina-trogir-card-sm.avif 420w, ../assets/dest-aci-marina-trogir-card.avif 720w" sizes="(max-width:640px) 96px, (max-width:820px) 50vw, (max-width:1100px) 33vw, 300px" type="image/avif"><img src="../assets/dest-aci-marina-trogir-card.webp" srcset="../assets/dest-aci-marina-trogir-card-sm.webp 420w, ../assets/dest-aci-marina-trogir-card.webp 720w" sizes="(max-width:640px) 96px, (max-width:820px) 50vw, (max-width:1100px) 33vw, 300px" alt="ACI Marina Trogir" width="720" height="540" loading="lazy" decoding="async"></picture></div>
+      <div class="dest-card-body">
+        <h3>ACI Marina Trogir</h3>
+        <div class="dest-card-dirs">
+          <a href="destinations/aci-marina-trogir.html">S aerodroma</a>
+        </div>
       </div>
     </div>
     <div class="dest-card dest-card-pair reveal">
-      <h3>Marina Baotić</h3>
-      <div class="dest-card-dirs">
-        <a href="destinations/marina-baotic.html">S aerodroma</a>
+      <div class="dest-photo"><picture><source srcset="../assets/dest-marina-baotic-card-sm.avif 420w, ../assets/dest-marina-baotic-card.avif 720w" sizes="(max-width:640px) 96px, (max-width:820px) 50vw, (max-width:1100px) 33vw, 300px" type="image/avif"><img src="../assets/dest-marina-baotic-card.webp" srcset="../assets/dest-marina-baotic-card-sm.webp 420w, ../assets/dest-marina-baotic-card.webp 720w" sizes="(max-width:640px) 96px, (max-width:820px) 50vw, (max-width:1100px) 33vw, 300px" alt="Marina Baotić" width="720" height="540" loading="lazy" decoding="async"></picture></div>
+      <div class="dest-card-body">
+        <h3>Marina Baotić</h3>
+        <div class="dest-card-dirs">
+          <a href="destinations/marina-baotic.html">S aerodroma</a>
+        </div>
       </div>
     </div>
     <div class="dest-card dest-card-pair reveal">
-      <h3>Marina Kaštela</h3>
-      <div class="dest-card-dirs">
-        <a href="destinations/marina-kastela.html">S aerodroma</a>
+      <div class="dest-photo"><picture><source srcset="../assets/dest-marina-kastela-card-sm.avif 420w, ../assets/dest-marina-kastela-card.avif 720w" sizes="(max-width:640px) 96px, (max-width:820px) 50vw, (max-width:1100px) 33vw, 300px" type="image/avif"><img src="../assets/dest-marina-kastela-card.webp" srcset="../assets/dest-marina-kastela-card-sm.webp 420w, ../assets/dest-marina-kastela-card.webp 720w" sizes="(max-width:640px) 96px, (max-width:820px) 50vw, (max-width:1100px) 33vw, 300px" alt="Marina Kaštela" width="720" height="540" loading="lazy" decoding="async"></picture></div>
+      <div class="dest-card-body">
+        <h3>Marina Kaštela</h3>
+        <div class="dest-card-dirs">
+          <a href="destinations/marina-kastela.html">S aerodroma</a>
+        </div>
       </div>
     </div>
     <div class="dest-card dest-card-pair reveal">
-      <h3>Marina Agana</h3>
-      <div class="dest-card-dirs">
-        <a href="destinations/marina-agana.html">S aerodroma</a>
+      <div class="dest-photo"><picture><source srcset="../assets/dest-marina-agana-card-sm.avif 420w, ../assets/dest-marina-agana-card.avif 720w" sizes="(max-width:640px) 96px, (max-width:820px) 50vw, (max-width:1100px) 33vw, 300px" type="image/avif"><img src="../assets/dest-marina-agana-card.webp" srcset="../assets/dest-marina-agana-card-sm.webp 420w, ../assets/dest-marina-agana-card.webp 720w" sizes="(max-width:640px) 96px, (max-width:820px) 50vw, (max-width:1100px) 33vw, 300px" alt="Marina Agana" width="720" height="540" loading="lazy" decoding="async"></picture></div>
+      <div class="dest-card-body">
+        <h3>Marina Agana</h3>
+        <div class="dest-card-dirs">
+          <a href="destinations/marina-agana.html">S aerodroma</a>
+        </div>
       </div>
     </div>
     <div class="dest-card dest-card-pair reveal">
-      <h3>Marina Mandalina</h3>
-      <div class="dest-card-dirs">
-        <a href="destinations/marina-mandalina.html">S aerodroma</a>
+      <div class="dest-photo"><picture><source srcset="../assets/dest-marina-mandalina-card-sm.avif 420w, ../assets/dest-marina-mandalina-card.avif 720w" sizes="(max-width:640px) 96px, (max-width:820px) 50vw, (max-width:1100px) 33vw, 300px" type="image/avif"><img src="../assets/dest-marina-mandalina-card.webp" srcset="../assets/dest-marina-mandalina-card-sm.webp 420w, ../assets/dest-marina-mandalina-card.webp 720w" sizes="(max-width:640px) 96px, (max-width:820px) 50vw, (max-width:1100px) 33vw, 300px" alt="Marina Mandalina" width="720" height="540" loading="lazy" decoding="async"></picture></div>
+      <div class="dest-card-body">
+        <h3>Marina Mandalina</h3>
+        <div class="dest-card-dirs">
+          <a href="destinations/marina-mandalina.html">S aerodroma</a>
+        </div>
       </div>
     </div>
     <div class="dest-card dest-card-pair reveal">
-      <h3>Marina Dalmacija</h3>
-      <div class="dest-card-dirs">
-        <a href="destinations/marina-dalmacija.html">S aerodroma</a>
+      <div class="dest-photo"><picture><source srcset="../assets/dest-marina-dalmacija-card-sm.avif 420w, ../assets/dest-marina-dalmacija-card.avif 720w" sizes="(max-width:640px) 96px, (max-width:820px) 50vw, (max-width:1100px) 33vw, 300px" type="image/avif"><img src="../assets/dest-marina-dalmacija-card.webp" srcset="../assets/dest-marina-dalmacija-card-sm.webp 420w, ../assets/dest-marina-dalmacija-card.webp 720w" sizes="(max-width:640px) 96px, (max-width:820px) 50vw, (max-width:1100px) 33vw, 300px" alt="Marina Dalmacija" width="720" height="540" loading="lazy" decoding="async"></picture></div>
+      <div class="dest-card-body">
+        <h3>Marina Dalmacija</h3>
+        <div class="dest-card-dirs">
+          <a href="destinations/marina-dalmacija.html">S aerodroma</a>
+        </div>
       </div>
     </div>
     <div class="dest-card dest-card-pair reveal">
-      <h3>Marina Frapa</h3>
-      <div class="dest-card-dirs">
-        <a href="destinations/marina-frapa.html">S aerodroma</a>
+      <div class="dest-photo"><picture><source srcset="../assets/dest-marina-frapa-card-sm.avif 420w, ../assets/dest-marina-frapa-card.avif 720w" sizes="(max-width:640px) 96px, (max-width:820px) 50vw, (max-width:1100px) 33vw, 300px" type="image/avif"><img src="../assets/dest-marina-frapa-card.webp" srcset="../assets/dest-marina-frapa-card-sm.webp 420w, ../assets/dest-marina-frapa-card.webp 720w" sizes="(max-width:640px) 96px, (max-width:820px) 50vw, (max-width:1100px) 33vw, 300px" alt="Marina Frapa" width="720" height="540" loading="lazy" decoding="async"></picture></div>
+      <div class="dest-card-body">
+        <h3>Marina Frapa</h3>
+        <div class="dest-card-dirs">
+          <a href="destinations/marina-frapa.html">S aerodroma</a>
+        </div>
       </div>
     </div>
     <div class="dest-card dest-card-pair reveal">
-      <h3>Marina Kornati</h3>
-      <div class="dest-card-dirs">
-        <a href="destinations/marina-kornati.html">S aerodroma</a>
+      <div class="dest-photo"><picture><source srcset="../assets/dest-marina-kornati-card-sm.avif 420w, ../assets/dest-marina-kornati-card.avif 720w" sizes="(max-width:640px) 96px, (max-width:820px) 50vw, (max-width:1100px) 33vw, 300px" type="image/avif"><img src="../assets/dest-marina-kornati-card.webp" srcset="../assets/dest-marina-kornati-card-sm.webp 420w, ../assets/dest-marina-kornati-card.webp 720w" sizes="(max-width:640px) 96px, (max-width:820px) 50vw, (max-width:1100px) 33vw, 300px" alt="Marina Kornati" width="720" height="540" loading="lazy" decoding="async"></picture></div>
+      <div class="dest-card-body">
+        <h3>Marina Kornati</h3>
+        <div class="dest-card-dirs">
+          <a href="destinations/marina-kornati.html">S aerodroma</a>
+        </div>
       </div>
     </div>
     </div>
@@ -417,9 +525,9 @@
       <h2>Transferi sa zračnih luka Dubrovnik i Zadar</h2>
       <p>Dugi privatni transferi s druga dva dalmatinska aerodroma, do odredišta udaljenih najmanje 50 km, po fiksnoj cijeni.</p>
     </div>
-    <div class="dest-grid">
-    <a href="airports/dubrovnik-airport.html" class="dest-card reveal"><h3>Zračna luka Dubrovnik</h3></a>
-    <a href="airports/zadar-airport.html" class="dest-card reveal"><h3>Zračna luka Zadar</h3></a>
+    <div class="dest-grid dest-grid--photo">
+    <a href="airports/dubrovnik-airport.html" class="dest-card reveal"><div class="dest-photo"><picture><source srcset="../assets/dest-airport-dubrovnik-card-sm.avif 420w, ../assets/dest-airport-dubrovnik-card.avif 720w" sizes="(max-width:640px) 96px, (max-width:820px) 50vw, (max-width:1100px) 33vw, 300px" type="image/avif"><img src="../assets/dest-airport-dubrovnik-card.webp" srcset="../assets/dest-airport-dubrovnik-card-sm.webp 420w, ../assets/dest-airport-dubrovnik-card.webp 720w" sizes="(max-width:640px) 96px, (max-width:820px) 50vw, (max-width:1100px) 33vw, 300px" alt="Zračna luka Dubrovnik" width="720" height="540" loading="lazy" decoding="async"></picture></div><div class="dest-card-body"><h3>Zračna luka Dubrovnik</h3></div></a>
+    <a href="airports/zadar-airport.html" class="dest-card reveal"><div class="dest-photo"><picture><source srcset="../assets/dest-airport-zadar-card-sm.avif 420w, ../assets/dest-airport-zadar-card.avif 720w" sizes="(max-width:640px) 96px, (max-width:820px) 50vw, (max-width:1100px) 33vw, 300px" type="image/avif"><img src="../assets/dest-airport-zadar-card.webp" srcset="../assets/dest-airport-zadar-card-sm.webp 420w, ../assets/dest-airport-zadar-card.webp 720w" sizes="(max-width:640px) 96px, (max-width:820px) 50vw, (max-width:1100px) 33vw, 300px" alt="Zračna luka Zadar" width="720" height="540" loading="lazy" decoding="async"></picture></div><div class="dest-card-body"><h3>Zračna luka Zadar</h3></div></a>
     </div>
   </div>
 </section>
@@ -459,6 +567,45 @@
     <a href="https://wa.me/385917856056" target="_blank" rel="noopener" class="btn btn-gold">Pišite nam na WhatsApp</a>
   </div>
 </div>
+<section class="section-tight photo-credits-sec">
+  <div class="wrap">
+    <details class="photo-credits">
+      <summary>Autori fotografija</summary>
+      <p>Fotografije područja koja opslužujemo preuzete su s Wikimedia Commonsa i koriste se pod prikazanim licencijama. Ilustriraju okolicu i ne prikazuju uvijek točno navedeno mjesto.</p>
+      <ul>
+      <li>Baška Voda · <a href="https://commons.wikimedia.org/wiki/File:Op%C4%87ina_Ba%C5%A1ka_Voda,_Croatia_-_panoramio_(5).jpg" target="_blank" rel="noopener nofollow">“Općina Baška Voda, Croatia - panoramio (5).jpg”</a> · Branik P · <a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="noopener nofollow">CC BY-SA 3.0</a></li>
+      <li>Šibenik · <a href="https://commons.wikimedia.org/wiki/File:%C5%A0ibenik_BW_2024-09-30_10-50-52.jpg" target="_blank" rel="noopener nofollow">“Šibenik BW 2024-09-30 10-50-52.jpg”</a> · Berthold Werner · <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener nofollow">CC BY-SA 4.0</a></li>
+      <li>Vodice · <a href="https://commons.wikimedia.org/wiki/File:Vodice_(Croatia)_-_riva_(istok).jpg" target="_blank" rel="noopener nofollow">“Vodice (Croatia) - riva (istok).jpg”</a> · Silverije · <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener nofollow">CC BY-SA 4.0</a></li>
+      <li>Primošten · <a href="https://commons.wikimedia.org/wiki/File:Aerial_image_of_Primo%C5%A1ten_(view_from_the_southeast).jpg" target="_blank" rel="noopener nofollow">“Aerial image of Primošten (view from the southeast).jpg”</a> · Carsten Steger · <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener nofollow">CC BY-SA 4.0</a></li>
+      <li>Kaštela · <a href="https://commons.wikimedia.org/wiki/File:Ka%C5%A1tel_Gomilica_2018-08-08_sever.jpg" target="_blank" rel="noopener nofollow">“Kaštel Gomilica 2018-08-08 sever.jpg”</a> · Draceane · <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener nofollow">CC BY-SA 4.0</a></li>
+      <li>Rogoznica · <a href="https://commons.wikimedia.org/wiki/File:Fire_Disaster_in_the_Municipality_of_Rogoznica.jpg" target="_blank" rel="noopener nofollow">“Fire Disaster in the Municipality of Rogoznica.jpg”</a> · Markogalicx · <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener nofollow">CC BY-SA 4.0</a></li>
+      <li>Ražanj · <a href="https://commons.wikimedia.org/wiki/File:Razanj_Lighthouse_2017_P02.jpg" target="_blank" rel="noopener nofollow">“Razanj Lighthouse 2017 P02.jpg”</a> · Fallaner · <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener nofollow">CC BY-SA 4.0</a></li>
+      <li>Grebaštica · <a href="https://commons.wikimedia.org/wiki/File:Greba%C5%A1tica.jpg" target="_blank" rel="noopener nofollow">“Grebaštica.jpg”</a> · CFrealmadridcr7 · <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener nofollow">CC BY-SA 4.0</a></li>
+      <li>Vinišće · <a href="https://commons.wikimedia.org/wiki/File:View-of-Vinisce.jpg" target="_blank" rel="noopener nofollow">“View-of-Vinisce.jpg”</a> · Zvone00 · <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener nofollow">CC BY-SA 4.0</a></li>
+      <li>Seget Donji · <a href="https://commons.wikimedia.org/wiki/File:Seget_Donji_-_ribarsko_selo.jpg" target="_blank" rel="noopener nofollow">“Seget Donji - ribarsko selo.jpg”</a> · Ante.sore · <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener nofollow">CC BY-SA 4.0</a></li>
+      <li>Pisak · <a href="https://commons.wikimedia.org/wiki/File:K00_172_Pisak.jpg" target="_blank" rel="noopener nofollow">“K00 172 Pisak.jpg”</a> · Falk2 · <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener nofollow">CC BY-SA 4.0</a></li>
+      <li>Marušići · <a href="https://commons.wikimedia.org/wiki/File:Omi%C5%A1_Marusici_-_panoramio.jpg" target="_blank" rel="noopener nofollow">“Omiš Marusici - panoramio.jpg”</a> · astuadam · <a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="noopener nofollow">CC BY-SA 3.0</a></li>
+      <li>Promajna · <a href="https://commons.wikimedia.org/wiki/File:Promajna_z_mola.JPG" target="_blank" rel="noopener nofollow">“Promajna z mola.JPG”</a> · Pe3kZA · <a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="noopener nofollow">CC BY-SA 3.0</a></li>
+      <li>Tučepi · <a href="https://commons.wikimedia.org/wiki/File:Tu%C4%8Depi-cesta-k-Makarske-vyhled2025.jpg" target="_blank" rel="noopener nofollow">“Tučepi-cesta-k-Makarske-vyhled2025.jpg”</a> · Ben Skála · <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener nofollow">CC BY-SA 4.0</a></li>
+      <li>Živogošće · <a href="https://commons.wikimedia.org/wiki/File:Dalmacia,_%C5%BDivogo%C5%A1%C4%8De_22_Croatia.jpg" target="_blank" rel="noopener nofollow">“Dalmacia, Živogošče 22 Croatia.jpg”</a> · Doko · <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener nofollow">CC BY-SA 4.0</a></li>
+      <li>Podgora · <a href="https://commons.wikimedia.org/wiki/File:Croatia_Podgora.JPG" target="_blank" rel="noopener nofollow">“Croatia Podgora.JPG”</a> · Adrian Rzepiszcz · <a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="noopener nofollow">CC BY-SA 3.0</a></li>
+      <li>Murter · <a href="https://commons.wikimedia.org/wiki/File:Murter_from_Gradina.jpg" target="_blank" rel="noopener nofollow">“Murter from Gradina.jpg”</a> · Schreckgespenst · <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener nofollow">CC BY-SA 4.0</a></li>
+      <li>Biograd na Moru · <a href="https://commons.wikimedia.org/wiki/File:PR%C3%8DSTAV_V_BIOGRADE_-_HARBOUR_IN_BIOGRAD_-_panoramio.jpg" target="_blank" rel="noopener nofollow">“PRÍSTAV V BIOGRADE - HARBOUR IN BIOGRAD - panoramio.jpg”</a> · ANDREJ NEUHERZ · <a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="noopener nofollow">CC BY-SA 3.0</a></li>
+      <li>ACI Marina Split · <a href="https://commons.wikimedia.org/wiki/File:Split_Waterfront,_Looking_Towards_the_Marjan_Peninsula.jpg" target="_blank" rel="noopener nofollow">“Split Waterfront, Looking Towards the Marjan Peninsula.jpg”</a> · Alistair Young · <a href="https://creativecommons.org/licenses/by/2.0" target="_blank" rel="noopener nofollow">CC BY 2.0</a></li>
+      <li>ACI Marina Trogir · <a href="https://commons.wikimedia.org/wiki/File:Most_%C4%8Ciovo-Trogir,_2018_(01).jpg" target="_blank" rel="noopener nofollow">“Most Čiovo-Trogir, 2018 (01).jpg”</a> · Draceane · <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener nofollow">CC BY-SA 4.0</a></li>
+      <li>Marina Baotić · <a href="https://commons.wikimedia.org/wiki/File:Seget_Vranjica_i_zaljev.jpg" target="_blank" rel="noopener nofollow">“Seget Vranjica i zaljev.jpg”</a> · Kornjaca · <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener nofollow">CC BY-SA 4.0</a></li>
+      <li>Marina Kaštela · <a href="https://commons.wikimedia.org/wiki/File:Marina_-_panoramio_-_Rudy_P.jpg" target="_blank" rel="noopener nofollow">“Marina - panoramio - Rudy P.jpg”</a> · Rudy_P · <a href="https://creativecommons.org/licenses/by/3.0" target="_blank" rel="noopener nofollow">CC BY 3.0</a></li>
+      <li>Marina Agana · <a href="https://commons.wikimedia.org/wiki/File:Marina_-_Flickr_-_jns001_(1).jpg" target="_blank" rel="noopener nofollow">“Marina - Flickr - jns001 (1).jpg”</a> · János Tamás · <a href="https://creativecommons.org/licenses/by/2.0" target="_blank" rel="noopener nofollow">CC BY 2.0</a></li>
+      <li>Marina Mandalina · <a href="https://commons.wikimedia.org/wiki/File:Marina_Mandalina,_Op%C4%87ina_%C5%A0ibenik,_Croatia_-_panoramio_-_Lubo%C5%A1_Holi%C4%8D_(7).jpg" target="_blank" rel="noopener nofollow">“Marina Mandalina, Općina Šibenik, Croatia - panoramio - Luboš Holič (7).jpg”</a> · Luboš Holič · <a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="noopener nofollow">CC BY-SA 3.0</a></li>
+      <li>Marina Dalmacija · <a href="https://commons.wikimedia.org/wiki/File:Marina_Dalmacija_bei_Sukosan_-_panoramio.jpg" target="_blank" rel="noopener nofollow">“Marina Dalmacija bei Sukosan - panoramio.jpg”</a> · qwesy qwesy · <a href="https://creativecommons.org/licenses/by/3.0" target="_blank" rel="noopener nofollow">CC BY 3.0</a></li>
+      <li>Marina Frapa · <a href="https://commons.wikimedia.org/wiki/File:Marina_Frapa,_Rogoznica_-_panoramio_-_F.Krikava,_Znojmo.jpg" target="_blank" rel="noopener nofollow">“Marina Frapa, Rogoznica - panoramio - F.Krikava, Znojmo.jpg”</a> · F.Krikava, Znojmo · <a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="noopener nofollow">CC BY-SA 3.0</a></li>
+      <li>Marina Kornati · <a href="https://commons.wikimedia.org/wiki/File:Waiting_for_the_storm_safely_in_port.jpg" target="_blank" rel="noopener nofollow">“Waiting for the storm safely in port.jpg”</a> · Josef Grunig · <a href="https://creativecommons.org/licenses/by-sa/2.0" target="_blank" rel="noopener nofollow">CC BY-SA 2.0</a></li>
+      <li>Zračna luka Dubrovnik · <a href="https://commons.wikimedia.org/wiki/File:Pista_%C4%8Cilipi.JPG" target="_blank" rel="noopener nofollow">“Pista Čilipi.JPG”</a> · Bracodbk · <a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="noopener nofollow">CC BY-SA 3.0</a></li>
+      <li>Zračna luka Zadar · <a href="https://commons.wikimedia.org/wiki/File:Waiting_area,_Zadar_Airport.jpg" target="_blank" rel="noopener nofollow">“Waiting area, Zadar Airport.jpg”</a> · Tromber · <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener nofollow">CC BY-SA 4.0</a></li>
+      </ul>
+    </details>
+  </div>
+</section>
 <footer>
   <div class="footer-inner">
     <div class="footer-col">
