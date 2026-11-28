@@ -2077,10 +2077,10 @@ details.faq-item--blog > p{margin:12px 0 0; font-size:0.96rem;}
   .page-home .fleet-layout .fleet-spec-icon:nth-child(3){display:flex;}
   .page-home .fleet-layout .fleet-spec-icon svg{width:15px; height:15px;}
 
-  /* Day trips: first three only, with a link to the full list below. */
+  /* Day trips: first three only. The "All day trips" link sits under the heading,
+     like View All Routes and View All Vehicles. */
   .page-home .dt-strip .dt-card:nth-child(n+4){display:none;}
-  .page-home .dt-more{display:inline-block; margin-top:18px;}
-  .page-home .dt-strip-section .section-head .link{display:none;}
+  .page-home .dt-strip-section .section-head{flex-direction:column; align-items:flex-start;}
 
   /* Reviews: stacked, first three only (the Google link above has the rest).
      The old swipe row trapped vertical scrolling under the finger. */
