@@ -226,33 +226,32 @@ body.page-home .dt-card:hover img{transform:none;}
 .rt-from{font-size:0.86rem; color:var(--gray);}
 .rt-from [data-price]{font-weight:700; color:var(--navy); font-size:0.98rem;}
 .rt-link{font-size:0.86rem; font-weight:600; color:var(--navy); white-space:nowrap;}
-/* the fourth slot of the day-trip row: a quiet link to the full list (phones use the link under the list instead) */
-body.page-home .dt-all{display:flex; align-items:center; justify-content:center; aspect-ratio:4 / 3; align-self:start; border:1px solid var(--line); border-radius:8px; background:var(--bg-2); color:var(--navy); font-weight:600; font-size:0.95rem; text-align:center; padding:12px;}
-@media (hover:hover) and (pointer:fine){ body.page-home .dt-all:hover{border-color:var(--navy);} }
-@media (max-width:640px){ body.page-home .dt-all{display:none;} }
-body.page-home .dt-card-body b{color:var(--navy); font-size:1.05rem; line-height:1.3; font-weight:600; margin-bottom:6px;}
-body.page-home .dt-card-body .dt-price{margin-top:auto; padding-top:10px; border-top:1px solid var(--line); font-size:0.86rem; color:var(--gray);}
+body.page-home .dt-card-body b{color:var(--navy); font-size:1.05rem; line-height:1.3; font-weight:600; margin-bottom:4px;}
+body.page-home .dt-card-body .dt-desc{display:block; font-size:0.9rem; line-height:1.5; color:var(--gray); margin:0 0 10px;}
+body.page-home .dt-card-body .dt-foot{margin-top:auto; display:flex; align-items:baseline; justify-content:space-between; gap:10px; flex-wrap:wrap; padding-top:10px; border-top:1px solid var(--line);}
+body.page-home .dt-card-body .dt-price{font-size:0.86rem; color:var(--gray);}
+body.page-home .dt-card-body .dt-link{font-size:0.86rem; font-weight:600; color:var(--navy); white-space:nowrap;}
 body.page-home .dt-card-body .dt-price strong{color:var(--navy); font-size:0.98rem; font-weight:700;}
 @media (hover:hover) and (pointer:fine){ .rt-link:hover, .fleet-book:hover{color:var(--cta-hover);} .rt-body h3 a:hover, body.page-home .dt-card:hover b{text-decoration:underline; text-underline-offset:3px;} }
 @media (max-width:1023px){ .rt-grid, body.page-home .dt-strip{grid-template-columns:repeat(2, minmax(0,1fr)); gap:24px 18px;} }
 @media (max-width:640px){
   .rt-grid, body.page-home .dt-strip{grid-template-columns:1fr; gap:0;}
   .rt-item, body.page-home .dt-card{flex-direction:row; align-items:center; gap:14px; padding:12px 0; border-bottom:1px solid var(--line);}
-  .rt-item:last-child, body.page-home .dt-card:nth-last-child(2){border-bottom:0;}
+  .rt-item:last-child, body.page-home .dt-card:last-child{border-bottom:0;}
   .rt-photo, body.page-home .dt-card picture{flex:0 0 96px; width:96px; height:72px; aspect-ratio:4 / 3; align-self:flex-start;}
   .rt-body, body.page-home .dt-card-body{padding-top:0; flex:1; min-width:0; align-self:stretch; justify-content:center;}
   .rt-body h3, body.page-home .dt-card-body b{font-size:1rem; margin-bottom:3px;}
   .rt-body p{font-size:0.86rem; line-height:1.4; margin-bottom:6px;}
-  .rt-foot, body.page-home .dt-card-body .dt-price{border-top:0; padding-top:0; margin-top:0;}
-  body.page-home .dt-card-body .dt-price{margin-top:4px;}
+  .rt-foot, body.page-home .dt-card-body .dt-foot{border-top:0; padding-top:0; margin-top:0;}
+  body.page-home .dt-card-body .dt-desc{font-size:0.86rem; line-height:1.4; margin-bottom:6px;}
 }
 
 /* ---------- Reviews ---------- */
 body.page-home .testimonials{background:var(--bg-2);}
 body.page-home .testimonials .section-head.center{text-align:center; margin-left:auto; margin-right:auto;}
 body.page-home .testimonials .section-head.center .eyebrow{justify-content:center;}
-/* The rating block is one centred column: logo, stars, score, link. */
-body.page-home .review-stat{display:flex; flex-direction:column; align-items:center; justify-content:center; gap:6px; margin:0 auto 20px; padding:0; border:0; background:none; box-shadow:none; text-align:center;}
+/* The rating block is one left-aligned column (like the section heads): logo, stars, score, link. */
+body.page-home .review-stat{display:flex; flex-direction:column; align-items:flex-start; justify-content:center; gap:6px; margin:0 0 20px; padding:0; border:0; background:none; box-shadow:none; text-align:left;}
 .review-g{display:block; width:24px; height:24px; flex-shrink:0; margin:0;}
 body.page-home .review-stars{display:block; color:var(--star); font-size:1.05rem; letter-spacing:2px; line-height:1;}
 body.page-home .review-score{font-family:'Inter',sans-serif; font-size:1.05rem; font-weight:700; color:var(--navy); line-height:1.3;}
