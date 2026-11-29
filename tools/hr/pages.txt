@@ -89,3 +89,9 @@ day-trips/dubrovnik-ston.html
 day-trips/biokovo-skywalk.html
 blog/dubrovnik-airport-to-split-transfer.html
 blog/zadar-airport-to-split-transfer.html
+hotel-transfers/hotel-park-split.html
+hotel-transfers/hotel-bellevue-split.html
+hotel-transfers/grand-hotel-slavia.html
+hotel-transfers/bluesun-hotel-neptun.html
+hotel-transfers/bluesun-hotel-jadran.html
+hotel-transfers/heritage-hotel-kastelet.html

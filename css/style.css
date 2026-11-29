@@ -2248,3 +2248,8 @@ footer{padding:64px 32px 28px;}
   .trip-grid--photo .trip-card .btn, .trip-grid--photo .trip-card:hover .btn-gold{display:inline-block; width:auto; margin:0; padding:0; min-height:0; background:none; border:0; box-shadow:none; color:var(--navy); font-size:0.86rem; font-weight:600; letter-spacing:0; text-transform:none; text-align:left;}
   .trip-grid--photo .trip-card .btn::after{content:' \2192'; display:inline; position:static; background:none; inset:auto; opacity:1; width:auto; height:auto; transform:none; transition:none; animation:none;}
 }
+
+/* Photo credit line under the hero photo of a hotel page (CC licences ask for attribution) */
+.hotel-photo-credit{max-width:1280px; margin:-22px auto 28px; padding:0 40px; font-size:0.78rem; line-height:1.4; color:var(--gray);}
+.hotel-photo-credit a{color:inherit; text-decoration:underline;}
+@media (max-width:640px){ .hotel-photo-credit{padding:0 20px; margin-top:-14px;} }

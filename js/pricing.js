@@ -130,6 +130,12 @@ const DESTINATION_NAMES = {
   lemeridien: "Le Méridien Lav Split, Podstrana, Croatia",
   medora: "Medora Auri Family Beach Resort, Podgora, Croatia",
   radisson: "Radisson Blu Resort Split, Split, Croatia",
+  parksplit: "Hotel Park Split, Hatzeov perivoj 3, Split, Croatia",
+  bellevue: "Hotel Bellevue Split, Bana Josipa Jelačića 2, Split, Croatia",
+  slavia: "Grand Hotel Slavia, Obala Sv. Nikole 71, Baška Voda, Croatia",
+  neptun: "Bluesun Hotel Neptun, Tučepi, Croatia",
+  jadran: "Bluesun Hotel Jadran, Tučepi, Croatia",
+  kastelet: "Heritage Hotel Kaštelet, Tučepi, Croatia",
   // other airports: pickup points for the pages under /airports/ (?pickup=...)
   dbvairport: "Dubrovnik Airport (DBV), Croatia",
   zadairport: "Zadar Airport (ZAD), Croatia"
