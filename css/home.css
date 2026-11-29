@@ -237,7 +237,7 @@ body.page-home .dt-card-body .dt-price strong{color:var(--navy); font-size:0.98r
 @media (max-width:640px){
   .rt-grid, body.page-home .dt-strip{grid-template-columns:1fr; gap:0;}
   .rt-item, body.page-home .dt-card{flex-direction:row; align-items:center; gap:14px; padding:12px 0; border-bottom:1px solid var(--line);}
-  .rt-item:last-child, body.page-home .dt-card:last-child{border-bottom:0;}
+  .rt-item:last-child, body.page-home .dt-card:nth-child(3){border-bottom:0;}
   .rt-photo, body.page-home .dt-card picture{flex:0 0 96px; width:96px; height:72px; aspect-ratio:4 / 3; align-self:flex-start;}
   .rt-body, body.page-home .dt-card-body{padding-top:0; flex:1; min-width:0; align-self:stretch; justify-content:center;}
   .rt-body h3, body.page-home .dt-card-body b{font-size:1rem; margin-bottom:3px;}
@@ -247,7 +247,7 @@ body.page-home .dt-card-body .dt-price strong{color:var(--navy); font-size:0.98r
 }
 
 /* ---------- Reviews ---------- */
-body.page-home .testimonials{background:var(--bg-2);}
+body.page-home .testimonials{background:#fff;}
 body.page-home .testimonials .section-head.center{text-align:center; margin-left:auto; margin-right:auto;}
 body.page-home .testimonials .section-head.center .eyebrow{justify-content:center;}
 /* The rating block is one left-aligned column (like the section heads): logo, stars, score, link. */
@@ -284,7 +284,7 @@ body.page-home .testi-carousel .testi-grid .testi-card, body.page-home .testi-ca
 }
 
 /* ---------- Why choose us: four short benefits ---------- */
-body.page-home .wc{background:#fff;}
+body.page-home .wc{background:var(--bg-2);}
 .wc-grid{list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(4, minmax(0,1fr)); gap:22px;}
 .wc-item{padding:0;}
 .wc-item svg{width:24px; height:24px; color:var(--navy); margin-bottom:10px; display:block;}
