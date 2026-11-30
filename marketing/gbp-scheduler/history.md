@@ -189,4 +189,10 @@ Some pickups start long before sunrise. Vivian Wan wrote in her Google review: "
 
 Book your transfer → airportsplittransfer.com
 
+## 2026-11-30 07:16 UTC — Airport transfer post — The fleet
+
+Two travellers with a couple of suitcases or a group of eight with the whole holiday's luggage: the right car is already in the fleet. A Škoda Superb takes up to four passengers, a Mercedes V-Class up to seven and a Renault Trafic up to eight. The price is fixed per vehicle, so a bigger group simply shares one total.
+
+Book your transfer → airportsplittransfer.com
+
 <!-- New entries are appended above this line by each scheduled firing. -->
