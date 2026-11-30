@@ -1,7 +1,9 @@
 # "Split Airport Taxi Prices" article: new sections, FAQ items, title and meta description
 T = {
     'Quick answer:': 'Kratki odgovor:',
-    'a metered taxi from the rank to Split city centre usually costs about €40–55. A fixed-price private transfer to Split costs around €45 for a car (1–4 passengers) or around €60 for a van (up to 8), and the price covers the whole vehicle, not each passenger.': 'taksi sa stajališta do centra Splita na taksimetru obično košta oko €40–55. Privatni transfer po fiksnoj cijeni do Splita košta oko €45 za automobil (1–4 putnika) ili oko €60 za kombi (do 8 putnika), a cijena vrijedi za cijelo vozilo, ne po putniku.',
+    'a metered rank taxi from Split Airport to Split city centre usually costs about €40–55 per ride. Our fixed-price private transfer to Split city centre or the ferry port costs from': 'taksi sa stajališta na Zračnoj luci Split do centra Splita na taksimetru obično košta oko €40–55 po vožnji. Naš privatni transfer po fiksnoj cijeni do centra Splita ili trajektne luke košta od',
+    'by car (up to 4 passengers) or from': 'automobilom (do 4 putnika) ili od',
+    'by van (up to 8 passengers), per vehicle, with tolls, fuel and meet & greet included.': 'kombijem (do 8 putnika), po vozilu, uz cestarinu, gorivo i doček u dolaznom terminalu.',
     'Route pages with distances, drive times and fixed prices:': 'Stranice ruta s udaljenostima, vremenom vožnje i fiksnim cijenama:',
     'Split': 'Split',
     'Trogir': 'Trogir',

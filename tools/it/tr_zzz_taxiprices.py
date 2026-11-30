@@ -1,7 +1,9 @@
 # "Split Airport Taxi Prices" article: new sections, FAQ items, title and meta description
 T = {
     'Quick answer:': 'Risposta breve:',
-    'a metered taxi from the rank to Split city centre usually costs about €40–55. A fixed-price private transfer to Split costs around €45 for a car (1–4 passengers) or around €60 for a van (up to 8), and the price covers the whole vehicle, not each passenger.': "un taxi dal posteggio al centro di Spalato costa in genere circa €40–55 a tassametro. Un transfer privato a prezzo fisso fino a Spalato costa circa €45 per un'auto (1–4 passeggeri) o circa €60 per un van (fino a 8), e il prezzo vale per l'intero veicolo, non per ogni passeggero.",
+    'a metered rank taxi from Split Airport to Split city centre usually costs about €40–55 per ride. Our fixed-price private transfer to Split city centre or the ferry port costs from': "un taxi dal posteggio dell'aeroporto di Spalato al centro di Spalato costa in genere circa €40–55 a corsa, a tassametro. Il nostro transfer privato a prezzo fisso fino al centro di Spalato o al porto dei traghetti costa da",
+    'by car (up to 4 passengers) or from': 'in auto (fino a 4 passeggeri) o da',
+    'by van (up to 8 passengers), per vehicle, with tolls, fuel and meet & greet included.': 'in van (fino a 8 passeggeri), per veicolo, con pedaggi, carburante e accoglienza inclusi.',
     'Route pages with distances, drive times and fixed prices:': 'Pagine delle tratte con distanze, tempi di guida e prezzi fissi:',
     'Split': 'Spalato',
     'Trogir': 'Trogir',
