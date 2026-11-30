@@ -68,7 +68,7 @@ if __name__ == '__main__':
             if t not in ss: ss.add(t); seen.append(t)
     print(len(seen), 'unique segments,', sum(len(t.split()) for t in seen), 'words')
 
-URL_ATTRS = ['href', 'src', 'srcset', 'action', 'data-base', 'poster']
+URL_ATTRS = ['href', 'src', 'srcset', 'imagesrcset', 'action', 'data-base', 'poster']
 def is_rel(u):
     return u and not re.match(r'(https?:|//|/|#|mailto:|tel:|data:|javascript:|\?|\{)', u)
 
@@ -83,7 +83,7 @@ def prefix_paths(s, depth_prefix='../', en_dir='', exists_hr=()):
         return new + rest
     def fix_attr(m):
         attr, val = m.group(1), m.group(2)
-        if attr == 'srcset':
+        if attr in ('srcset', 'imagesrcset'):
             parts = [p.strip() for p in val.split(',')]
             out = []
             for p in parts:
