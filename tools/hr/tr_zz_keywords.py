@@ -49,7 +49,6 @@ T = {'Both are in the city centre, so the fare is the same as for any ride into 
                                                                                                                                                                                                                                                           'doći.',
  'Can you take me from Split Airport to the Old Town or the ferry port?': 'Možete li me odvesti sa Zračne luke Split do stare gradske jezgre ili trajektne '
                                                                           'luke?',
- 'Dubrovnik Airport to Split: Transfer, Bus or Taxi?': 'Dubrovnik Airport to Split: Transfer, Bus or Taxi?',
  "For guests visiting Split for the first time, we usually recommend Diocletian's Palace, a walk along the Riva and dinner in the old town.": 'Gostima koji '
                                                                                                                                               'prvi put dolaze '
                                                                                                                                               'u Split obično '
@@ -402,5 +401,4 @@ T = {'Both are in the city centre, so the fare is the same as for any ride into 
                                                                                                                                                                                                                                                                      'vidjet '
                                                                                                                                                                                                                                                                      'ćete '
                                                                                                                                                                                                                                                                      'fiksnu '
-                                                                                                                                                                                                                                                                     'cijenu.',
- 'Zadar Airport to Split: Transfer, Bus or Taxi?': 'Zadar Airport to Split: Transfer, Bus or Taxi?'}
+                                                                                                                                                                                                                                                                     'cijenu.'}

@@ -50,7 +50,6 @@ T = {'Both are in the city centre, so the fare is the same as for any ride into 
                                                                                                                                                                                                                                                           'auto.',
  'Can you take me from Split Airport to the Old Town or the ferry port?': "Potete portarmi dall'aeroporto di Spalato al centro storico o al porto dei "
                                                                           'traghetti?',
- 'Dubrovnik Airport to Split: Transfer, Bus or Taxi?': 'Dubrovnik Airport to Split: Transfer, Bus or Taxi?',
  "For guests visiting Split for the first time, we usually recommend Diocletian's Palace, a walk along the Riva and dinner in the old town.": 'Agli ospiti che '
                                                                                                                                               'visitano '
                                                                                                                                               'Spalato per la '
@@ -447,5 +446,4 @@ T = {'Both are in the city centre, so the fare is the same as for any ride into 
                                                                                                                                                                                                                                                                      'vedere '
                                                                                                                                                                                                                                                                      'il '
                                                                                                                                                                                                                                                                      'prezzo '
-                                                                                                                                                                                                                                                                     'fisso.',
- 'Zadar Airport to Split: Transfer, Bus or Taxi?': 'Zadar Airport to Split: Transfer, Bus or Taxi?'}
+                                                                                                                                                                                                                                                                     'fisso.'}
