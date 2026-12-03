@@ -195,4 +195,10 @@ Two travellers with a couple of suitcases or a group of eight with the whole hol
 
 Book your transfer → airportsplittransfer.com
 
+## 2026-12-03 16:10 UTC — Day trip post — Krka National Park
+
+Krka is the calmer choice among Croatia's great national parks: closer to Split, with easy wooden paths and the waterfalls of Skradinski Buk at the centre of the day. You travel in a private car or van with an English-speaking driver, who waits at the park while you explore at your own pace. One fixed price covers the 8-10 hour round trip: €280 by car, €325 by van.
+
+Book your transfer → airportsplittransfer.com
+
 <!-- New entries are appended above this line by each scheduled firing. -->
