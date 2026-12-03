@@ -1,0 +1,107 @@
+/* ==========================================================================
+   Homepage hero v2 (2026-12). Loaded after css/home.css, and only by pages
+   that carry <body class="page-home hero-v2">.
+   - Transparent navigation laid over the hero photo (no logo, no white bar).
+   - The photo shows the whole fleet and the logo; the booking form sits just
+     under the vehicles and overlaps the lower edge of the photo.
+   - The photo fades into the page background (#fff) so there is no edge.
+   Nothing in here touches the form's own styles or behaviour (home.css).
+   ========================================================================== */
+
+body.hero-v2{background:#fff;}
+
+/* ---------- Navigation over the photo ---------- */
+body.hero-v2 header,
+body.hero-v2 header.is-scrolled{
+  position:absolute; top:0; left:0; right:0; z-index:200;
+  background:transparent; box-shadow:none; border-bottom:0;
+}
+body.hero-v2 header.is-scrolled::before{display:none;}
+/* a light scrim behind the top strip keeps white links readable on the pale sky */
+body.hero-v2 header::after{
+  content:''; position:absolute; left:0; right:0; top:0; height:130px; z-index:-1; pointer-events:none;
+  background:linear-gradient(180deg, rgba(8,28,56,0.62) 0%, rgba(8,28,56,0.42) 40%, rgba(8,28,56,0.16) 75%, rgba(8,28,56,0) 100%);
+}
+body.hero-v2.page-home .nav{
+  height:64px; padding:0 32px; max-width:1400px; column-gap:14px;
+  grid-template-columns:1fr auto auto auto;
+  grid-template-areas:". langflag whatsapp toggle";
+}
+body.hero-v2 .nav-links{gap:28px; font-size:0.94rem; font-weight:500; letter-spacing:0;}
+body.hero-v2 .nav-links a,
+body.hero-v2 .nav-links a.active{color:#fff; text-shadow:0 1px 8px rgba(5,25,50,0.55);}
+body.hero-v2 .nav-links a::after{background:#fff;}
+body.hero-v2 .lang-dropdown-btn{
+  height:38px; color:#fff; background:rgba(8,28,56,0.28); border:1px solid rgba(255,255,255,0.7);
+  text-shadow:0 1px 6px rgba(5,25,50,0.5);
+}
+@media (hover:hover) and (pointer:fine){ body.hero-v2 .lang-dropdown-btn:hover{border-color:#fff; background:rgba(8,28,56,0.42);} }
+body.hero-v2 .nav-book{height:38px; background:#0A72E8; color:#fff;}
+@media (hover:hover) and (pointer:fine){ body.hero-v2 .nav-book:hover{background:#075fc4;} }
+body.hero-v2 .nav-toggle{color:#fff; text-shadow:0 1px 8px rgba(5,25,50,0.55);}
+
+/* laptops: same single row, a little tighter so the links never touch the plane in the photo */
+@media (min-width:1024px) and (max-width:1199px){
+  body.hero-v2.page-home .nav{height:56px; padding:0 20px;}
+  body.hero-v2 .nav-links{gap:16px; font-size:0.84rem;}
+}
+
+/* longer German and Italian link labels: a little tighter on the smallest laptop width so they never meet the language button */
+@media (min-width:1024px) and (max-width:1119px){
+  html:lang(de) body.hero-v2 .nav-links,
+  html:lang(it) body.hero-v2 .nav-links{gap:11px; font-size:0.8rem;}
+}
+
+/* tablet and phone: language button left, menu button right; the logo in the photo sits between them */
+@media (max-width:1023px){
+  body.hero-v2.page-home .nav{
+    height:56px; padding:0 12px; column-gap:10px;
+    grid-template-columns:auto 1fr auto;
+    grid-template-areas:"langflag . toggle";
+  }
+  body.hero-v2 .lang-dropdown{justify-self:start;}
+  body.hero-v2 .lang-dropdown-btn{height:34px;}
+  body.hero-v2 .nav-toggle{justify-self:end; margin:0;}
+}
+
+/* ---------- Photo ---------- */
+.hv{position:relative; background:#fff;}
+body.page-home main > section.hv{padding:0;}
+.hv-media{position:relative; line-height:0;}
+.hv-media img{display:block; width:100%; height:auto; aspect-ratio:1725 / 887;}
+/* wide screens: keep the form inside the first screen, never crop more than ~6% */
+@media (min-width:1024px){
+  .hv-media img{height:max(48.4vw, min(51.42vw, calc(100svh - 150px))); object-fit:cover; object-position:50% 30%;}
+}
+/* the photo dissolves into the exact page background colour */
+.hv-media::after{
+  content:''; position:absolute; left:0; right:0; bottom:0; height:13%; pointer-events:none;
+  background:linear-gradient(180deg, rgba(255,255,255,0) 0%, rgba(255,255,255,0.35) 38%, rgba(255,255,255,0.78) 74%, #fff 100%);
+}
+
+/* ---------- Booking form under the vehicles ---------- */
+.hv-book{position:relative; z-index:3; max-width:1200px; margin:-58px auto 0; padding:0 32px; scroll-margin-top:16px;}
+.hv-book .hf-form{margin:0;}
+.hv-book .hf-form .bw-compact,
+.hv-book .hf-form .booking-form-box{
+  background:#fff; border:1px solid rgba(16,36,59,0.07); border-radius:14px;
+  box-shadow:0 12px 32px rgba(16,36,59,0.14);
+}
+@media (max-width:1023px){ .hv-book{margin-top:-40px; padding:0 20px;} }
+@media (max-width:767px){ .hv-book{margin-top:-22px; padding:0 12px;} }
+
+/* ---------- Intro under the form (the page's H1 stays visible) ---------- */
+.hv-intro{background:#fff; text-align:center;}
+body.page-home main > section.hv-intro{padding:34px 0 6px;}
+.hv-intro-in{max-width:900px; margin:0 auto; padding:0 20px;}
+.hv-intro h1{
+  margin:0; font-size:clamp(1.65rem, 2.9vw, 2.45rem); line-height:1.16; letter-spacing:-0.02em;
+  font-weight:600; color:var(--navy); text-wrap:balance;
+}
+.hv-rating{display:flex; align-items:center; justify-content:center; flex-wrap:wrap; gap:4px 10px; margin:14px 0 0; font-size:0.92rem; color:var(--gray);}
+.hv-rating svg{width:20px; height:20px; flex-shrink:0;}
+.hv-rating .hero-trust-score{font-weight:700; color:var(--navy);}
+.hv-rating .hero-trust-stars{color:#C6A66B; letter-spacing:1px; margin:0;}
+.hv-rating .hero-trust-divider{width:1px; height:14px; background:rgba(16,36,59,0.25); display:inline-block;}
+.hv-lead{margin:10px auto 0; max-width:760px; font-size:1rem; line-height:1.6; color:var(--gray);}
+@media (max-width:767px){ body.page-home main > section.hv-intro{padding-top:26px;} .hv-lead{font-size:0.95rem;} }
