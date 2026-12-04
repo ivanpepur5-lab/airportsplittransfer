@@ -323,6 +323,10 @@ let step2FallbackTimer = null;
 function armStep2Fallback(){
   clearTimeout(step2FallbackTimer);
   step2FallbackTimer = setTimeout(() => {
+    // Never open the rest of the form while the guest is still typing an address;
+    // leaving the field (blur) arms this again.
+    const typing = document.activeElement && (document.activeElement.id === 'b-pickup' || document.activeElement.id === 'b-dropoff');
+    if(typing) return;
     if(document.getElementById('b-pickup').value.trim() && document.getElementById('b-dropoff').value.trim()){
       openStep2();
       updateSummary();
@@ -906,9 +910,26 @@ function runBookingPrefill(){
     showTripEdit();
   }
 
-  // Re-validate and re-fetch distance on every keystroke in either field
-  document.getElementById('b-pickup').addEventListener('input', () => { updateSummary(); maybeFetchDistance(); });
-  document.getElementById('b-dropoff').addEventListener('input', () => { updateSummary(); maybeFetchDistance(); });
+  // Re-validate on every keystroke, but look the distance up only once the
+  // address is finished: a suggestion is chosen (handled where the suggestion
+  // is picked), the field loses focus, or Enter is pressed. A lookup on every
+  // pause used to price half-typed words ("dubro" matched a far-away place,
+  // showed a huge price and opened the rest of the form mid-typing).
+  ['b-pickup', 'b-dropoff'].forEach(id => {
+    const field = document.getElementById(id);
+    field.addEventListener('input', () => {
+      clearTimeout(distanceFetchTimer); // drop a lookup queued for the previous text
+      updateSummary();
+    });
+    field.addEventListener('blur', () => { maybeFetchDistance(); armStep2Fallback(); });
+    field.addEventListener('keydown', e => {
+      if(e.key === 'Enter'){
+        const open = document.getElementById(id + '-suggest');
+        if(open && !open.hidden && field.getAttribute('aria-activedescendant')) return; // Enter picks the highlighted suggestion
+        maybeFetchDistance();
+      }
+    });
+  });
   document.getElementById('b-pickup').addEventListener('change', armStep2Fallback);
   document.getElementById('b-dropoff').addEventListener('change', armStep2Fallback);
   if(gotEnough) armStep2Fallback(); // a prefilled route never fires 'change' 
