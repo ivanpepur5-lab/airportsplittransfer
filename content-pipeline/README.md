@@ -1,5 +1,9 @@
 # SEO content pipeline — routes & blog
 
+> **Content standards (2026-12-04):** every article, rewrite and translation follows
+> [`SEO-CONTENT-STANDARDS.md`](SEO-CONTENT-STANDARDS.md). Where this README gives an older
+> target (such as a word count), the standards file wins.
+
 Once a week (Tuesday) the routine researches and **drafts** one new
 transfer-route page or blog article for airportsplittransfer.com, never
 repeating a topic already covered. **Nothing is published until Ivan has
@@ -102,7 +106,8 @@ guide. Uses the article template (breadcrumb → article-hero → article-body
 → Related Reading → Book CTA → Article + BreadcrumbList JSON-LD). Linked
 from `blog/index.html`'s list.
 
-Both get the same content bar: 900–1400 words, 5-question FAQ, SEO title
+Both get the same content bar: no fixed word count (as long as the intent
+needs, see `SEO-CONTENT-STANDARDS.md`), 5-question FAQ, SEO title
 50–60 characters, meta description 140–160 characters, internal links to
 existing route/blog pages, and the CTA "Book your private transfer"
 linking to `../index.html#booking`.
@@ -279,7 +284,7 @@ The Friday Routine was switched off on 2026-10-08.
 2. Decide route vs blog template.
 3. Write the English draft as Markdown in
    `content-pipeline/drafts/YYYY-MM-DD-<slug>.md`: proposed SEO title and
-   meta description, H1, the full body (900–1400 words), the 5 FAQ
+   meta description, H1, the full body (no fixed length), the 5 FAQ
    questions and answers, the internal links you plan, and for a route the
    `#to-airport` section text. Content rules below apply in full.
 4. At the end of the draft add two lists: **Facts to check** (every
