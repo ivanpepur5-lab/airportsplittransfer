@@ -264,9 +264,12 @@ body.page-home .review-stat .review-link{margin-top:2px;}
    scroll, so it stopped recording the Largest Contentful Paint (PageSpeed: NO_LCP). The first card
    now starts exactly at the snap position, so nothing scrolls at load. */
 .testi-carousel .testi-grid{
-  display:flex; gap:16px; overflow-x:auto; scroll-snap-type:x mandatory; scroll-behavior:smooth;
-  -webkit-overflow-scrolling:touch; scrollbar-width:none; padding:2px 0 4px; margin:0;
+  display:flex; gap:16px; overflow-x:hidden; scroll-snap-type:x mandatory; scroll-behavior:smooth;
+  scrollbar-width:none; padding:2px 0 4px; margin:0;
 }
+/* The row moves with the arrow buttons and the slow automatic advance (js/main.js), never by dragging:
+   a row the finger or trackpad can scroll sideways grabs the gesture and the page stops scrolling
+   while it is over the reviews. */
 .testi-carousel .testi-grid::-webkit-scrollbar{display:none;}
 body.page-home .testi-carousel .testi-grid .testi-card, body.page-home .testi-carousel .testi-grid .testi-card:nth-child(n+4){
   display:flex; flex-direction:column; flex:0 0 calc((100% - 32px) / 3); scroll-snap-align:start; border-radius:8px; padding:18px 20px; background:#fff; border:1px solid var(--line); box-shadow:none;
@@ -281,7 +284,11 @@ body.page-home .testi-carousel .testi-grid .testi-card, body.page-home .testi-ca
 .testi-btn[disabled]{opacity:0.4; cursor:default;}
 @media (max-width:900px){ body.page-home .testi-carousel .testi-grid .testi-card, body.page-home .testi-carousel .testi-grid .testi-card:nth-child(n+4){flex-basis:calc((100% - 16px) / 2);} }
 @media (max-width:640px){
-  body.page-home .testi-carousel .testi-grid .testi-card, body.page-home .testi-carousel .testi-grid .testi-card:nth-child(n+4){flex-basis:100%;}
+  /* Phones: a plain stacked list of the first three reviews, nothing scrolls sideways. */
+  .testi-carousel .testi-grid{display:grid; grid-template-columns:1fr; gap:12px; overflow:visible; scroll-snap-type:none; padding:0;}
+  body.page-home .testi-carousel .testi-grid .testi-card, body.page-home .testi-carousel .testi-grid .testi-card:nth-child(n+4){flex-basis:auto; scroll-snap-align:none;}
+  body.page-home .testi-carousel .testi-grid .testi-card:nth-child(n+4){display:none;}
+  .testi-controls{display:none;}
 }
 
 /* ---------- Why choose us: four short benefits ---------- */
