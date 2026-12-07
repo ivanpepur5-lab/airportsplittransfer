@@ -60,6 +60,8 @@ body.hero-v2 .nav-toggle{color:#fff; text-shadow:0 1px 8px rgba(5,25,50,0.55);}
     grid-template-areas:"langflag . toggle";
   }
   body.hero-v2 .lang-dropdown{justify-self:start;}
+  /* the button sits on the left here, so the menu opens to the right of it, not off the screen */
+  body.hero-v2 .lang-dropdown-menu{left:0; right:auto;}
   body.hero-v2 .lang-dropdown-btn{height:34px;}
   body.hero-v2 .nav-toggle{justify-self:end; margin:0;}
 }
