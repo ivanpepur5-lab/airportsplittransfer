@@ -201,4 +201,16 @@ Krka is the calmer choice among Croatia's great national parks: closer to Split,
 
 Book your transfer → airportsplittransfer.com
 
+## 2026-12-05 08:16 UTC — Customer review post — Fiona Maher (1 of 10, second cycle; angle: travelling with a baby, local recommendations)
+
+The first drive of a holiday with a baby sets the tone for everything after it. Fiona Maher, travelling with her nine-month-old, wrote in her Google review: "Ivan was so friendly and helpful... he really helped us and made sure all was ok. Gave us great recommendations too!" Tell us your child's age when you book and the right child seat is ready in the car. 5.0 stars from 40+ Google reviews.
+
+Book your transfer → airportsplittransfer.com
+
+## 2026-12-07 07:16 UTC — Airport transfer post — Popular routes (drive times from the confirmed facts)
+
+Some guests reach their apartment in Trogir about ten minutes after leaving Split Airport in normal traffic; others have the Makarska Riviera ahead of them, about 1 hour 45 minutes down the coast. Even Dubrovnik is a single ride, roughly 3 hours 30 minutes over the Pelješac Bridge. Whatever the distance, the price is fixed per vehicle before you travel, so a long route never ends with a surprise.
+
+Book your transfer → airportsplittransfer.com
+
 <!-- New entries are appended above this line by each scheduled firing. -->
