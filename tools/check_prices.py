@@ -154,6 +154,28 @@ for lang in LANGS:
         if not has_amount(t, PRICES["plitvice"]["skoda"]):
             problems.append(f"{p}: one-way price {PRICES['plitvice']['skoda']} (plitvice) not found")
 
+# 3a'''. Split Airport Transfers page, first FAQ answer: the visible answer carries stamped spans
+# (split:skoda, split:trafic), but the FAQPage JSON-LD is plain text, so its amounts are checked here
+for lang in LANGS:
+    p = f"{lang}split-airport-transfers.html"
+    if not os.path.exists(p):
+        continue
+    n_guides += 1
+    t = read(p)
+    faq = None
+    for blk in re.findall(r'<script type="application/ld\+json">(.*?)</script>', t, re.S):
+        d = json.loads(blk)
+        if d.get("@type") == "FAQPage":
+            faq = d["mainEntity"][0]["acceptedAnswer"]["text"]
+    if faq is None:
+        problems.append(f"{p}: no FAQPage JSON-LD")
+        continue
+    for veh in ("skoda", "trafic"):
+        if not has_amount(faq, PRICES["split"][veh]):
+            problems.append(f"{p}: first FAQ answer in JSON-LD lacks the {veh} price {PRICES['split'][veh]} (split)")
+        if f'data-price="split:{veh}"' not in t:
+            problems.append(f"{p}: first FAQ answer lacks the stamped split:{veh} price")
+
 # 3b. price table of the taxi price article
 ROWS = ["trogir", "split", "podstrana", "omis", "baskavoda", "makarska", "dubrovnik"]
 n_rows = 0
