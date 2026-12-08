@@ -69,7 +69,11 @@ body.hero-v2 .nav-toggle{color:#fff; text-shadow:0 1px 8px rgba(5,25,50,0.55);}
 /* ---------- Photo ---------- */
 .hv{position:relative; background:#fff;}
 body.page-home main > section.hv{padding:0;}
-.hv-media{position:relative; line-height:0;}
+.hv-media{
+  position:relative; line-height:0;
+  /* stands in for the photo until it has loaded (sky, mountains, sea, vehicles, ground sampled from the image) */
+  background:linear-gradient(180deg,#477ea5 0%,#6ea1cc 25%,#9dbbd6 40%,#577388 52%,#6b7a88 62%,#5a5250 78%,#b09b8d 92%,#fff 100%);
+}
 .hv-media img{display:block; width:100%; height:auto; aspect-ratio:1725 / 887;}
 /* wide screens: keep the form inside the first screen, never crop more than ~6% */
 @media (min-width:1024px){
@@ -91,6 +95,26 @@ body.page-home main > section.hv{padding:0;}
 }
 @media (max-width:1023px){ .hv-book{margin-top:-40px; padding:0 20px;} }
 @media (max-width:767px){ .hv-book{margin-top:-22px; padding:0 12px;} }
+
+/* Until the booking form has been inserted (js/booking-widget.js) and the full stylesheets have arrived, the
+   space it will occupy shows an empty white card of exactly the same size, so the page does not jump when the
+   form appears. The heights are the real heights of the compact form (the same in all six languages).
+   Only with JavaScript: without it the form cannot load, so nothing is reserved. */
+html.js body.hero-v2 #booking-widget-mount:not(.is-loaded),
+html.js:not(.css-ready) body.hero-v2 #booking-widget-mount{
+  min-height:406px; background:#fff; border:1px solid rgba(16,36,59,0.07); border-radius:14px;
+  box-shadow:0 12px 32px rgba(16,36,59,0.14);
+}
+html:not(.js) body.hero-v2 #booking-widget-mount{min-height:0;}
+@media (min-width:641px){
+  html.js body.hero-v2 #booking-widget-mount:not(.is-loaded), html.js:not(.css-ready) body.hero-v2 #booking-widget-mount{min-height:319px;}
+}
+@media (min-width:768px){
+  html.js body.hero-v2 #booking-widget-mount:not(.is-loaded), html.js:not(.css-ready) body.hero-v2 #booking-widget-mount{min-height:243px;}
+}
+@media (min-width:1200px){
+  html.js body.hero-v2 #booking-widget-mount:not(.is-loaded), html.js:not(.css-ready) body.hero-v2 #booking-widget-mount{min-height:159px;}
+}
 
 /* ---------- Intro under the form (the page's H1 stays visible) ---------- */
 .hv-intro{background:#fff; text-align:center;}

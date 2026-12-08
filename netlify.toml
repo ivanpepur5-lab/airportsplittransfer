@@ -4,7 +4,39 @@
   # and css/js URLs carry a content hash (?v=) so Cloudflare and
   # browsers never serve stale files after a deploy. Already stamped in the
   # repo; this keeps it right if a file was edited without re-stamping.
-  command = "python3 tools/stamp_prices.py || true; python3 tools/stamp_assets.py || true"
+  #
+  # First step: the homepages inline tools/critical-home.css (made from css/style.css,
+  # css/home.css and css/hero-v2.css by tools/make_critical_css.py, which needs Playwright and
+  # so is run on a development machine and committed, never here). If one of those three
+  # stylesheets or the generator changed without the file being regenerated, the inlined
+  # critical CSS would be out of date and the page would flash or jump on first paint, so the
+  # build stops here with an error (the live site stays as it was). --check only reads files.
+  # It runs before anything is stamped or deleted, while tools/ is still there.
+  #
+  # Last step: remove the project's internal files from the copy that is published.
+  # Netlify serves static files without regard to upper/lower case but _redirects
+  # matches case-sensitively, so /Tools/... or /Content-Pipeline/... would otherwise be
+  # readable. This runs after the two scripts above, which need tools/ (and
+  # tools/critical-home.css), and deletes only files of the build machine's fresh
+  # checkout, never anything in Git. email-templates/ is only the source of
+  # netlify/functions/lib/templates.js (a committed, generated file), not read at runtime.
+  # netlify/ stays (Netlify bundles the functions from it after this command); it is
+  # answered with 404 by netlify/edge-functions/block-internal-paths.js in any
+  # capitalisation. The build fails, and the live site stays as it was, if a file is
+  # still there afterwards. Only on Netlify's build machines (NETLIFY=true), so running
+  # this command by hand on a laptop never deletes anything.
+  command = '''
+python3 tools/make_critical_css.py --check || { echo "BUILD STOPPED: the critical CSS is out of date. On a development machine run: python3 tools/make_critical_css.py  and commit tools/critical-home.css and the homepages."; exit 1; }
+python3 tools/stamp_prices.py || true
+python3 tools/stamp_assets.py || true
+if [ "$NETLIFY" = "true" ] && [ -z "$NETLIFY_LOCAL" ]; then
+  rm -rf CLAUDE.md content-pipeline marketing tools email-templates skills-lock.json indexnow-ping.sh .agents .claude
+  for f in CLAUDE.md content-pipeline marketing tools email-templates skills-lock.json indexnow-ping.sh .agents .claude; do
+    if [ -e "$f" ]; then echo "internal path still present after cleanup: $f"; exit 1; fi
+  done
+  echo "internal files removed from the published copy"
+fi
+'''
   functions = "netlify/functions"
   # Skip the production build when a push only touches files that are not
   # part of the published site (GBP post log, content-pipeline notes,
