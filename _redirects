@@ -4,6 +4,30 @@
 https://www.airportsplittransfer.com/*  https://airportsplittransfer.com/:splat  301!
 https://serene-sunflower-6fd890.netlify.app/*  https://airportsplittransfer.com/:splat  301!
 
+# Internal project files. Netlify publishes the whole repository (publish = "." in
+# netlify.toml), so these would otherwise be readable by anyone who knows the URL.
+# They are not part of the website: always answer 404 Not Found. The "!" forces the
+# rule even though the file exists, and rules are read top to bottom, so this block
+# stays above all other rules. Functions are served from /.netlify/functions/ and
+# are not affected. Public files (partials/, assets/, css/, js/, robots.txt,
+# sitemap.xml, llms.txt, site.webmanifest, the IndexNow key file) are not listed
+# here and stay public. "noindex" alone does not hide a file; this rule does.
+/CLAUDE.md            /404  404!
+/content-pipeline     /404  404!
+/content-pipeline/*   /404  404!
+/marketing            /404  404!
+/marketing/*          /404  404!
+/tools                /404  404!
+/tools/*              /404  404!
+/netlify              /404  404!
+/netlify/*            /404  404!
+/email-templates      /404  404!
+/email-templates/*    /404  404!
+/.claude/*            /404  404!
+/.agents/*            /404  404!
+/skills-lock.json     /404  404!
+/indexnow-ping.sh     /404  404!
+
 /about  /about.html  200
 /blog/best-time-to-visit-split  /blog/best-time-to-visit-split.html  200
 /blog/flight-delay-guide  /blog/flight-delay-guide.html  200
