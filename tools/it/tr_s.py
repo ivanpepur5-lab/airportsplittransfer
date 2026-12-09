@@ -72,7 +72,7 @@ T = {
 "How much is a transfer from Split Airport to Dubrovnik?": "Quanto costa un transfer dall'aeroporto di Spalato a Dubrovnik?",
 "Around €380 for a car with up to 4 passengers and around €455 for a van with up to 8, per vehicle.": "Circa 380 € per un'auto fino a 4 passeggeri e circa 455 € per un van fino a 8, per veicolo.",
 "Many travellers heading to Dubrovnik end up flying into Split instead: because flights are cheaper, there are more routes, or they want to see both cities. The question is whether the 230 km in between is a problem or part of the trip. (For the route itself and places to stop, see our": "Molti viaggiatori diretti a Dubrovnik finiscono per atterrare a Spalato: perché i voli costano meno, ci sono più collegamenti o vogliono vedere entrambe le città. La domanda è se i 230 km in mezzo siano un problema o parte del viaggio. (Per il percorso e i posti dove fermarsi, vedi la nostra",
-"Split to Dubrovnik route guide": "guida al percorso Spalato–Dubrovnik",
+"Split to Dubrovnik route guide": "guida alla tratta Spalato–Dubrovnik",
 "When it makes sense": "Quando conviene",
 "The flight price difference is big.": "La differenza di prezzo del volo è grande.",
 "For a family, saving €100 or more per ticket on flights into Split easily covers the drive.": "Per una famiglia, risparmiare 100 € o più a biglietto sui voli per Spalato copre facilmente il viaggio in auto.",

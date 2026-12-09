@@ -305,7 +305,7 @@ T = {', per vehicle, not per person. The price is fixed before you travel and al
                                                                                                                                                              'tempo.',
  'About Us': 'Chi siamo',
  'Airport Transfers · October 2026': 'Transfer aeroportuali · ottobre 2026',
- 'All routes': 'Tutti i percorsi',
+ 'All routes': 'Tutte le tratte',
  'As anywhere in the region, keep passports or ID cards with you, not packed away in the boot.': 'Come ovunque nella regione, tieni passaporti o carte '
                                                                                                  "d'identità a portata di mano, non nascosti nel bagagliaio.",
  'Best for:': 'Ideale per:',
@@ -909,7 +909,7 @@ T = {', per vehicle, not per person. The price is fixed before you travel and al
                                                                                                                                                                                                                                                                      'mano.',
  'Pickup address by arrangement': 'Indirizzo di ritiro da concordare',
  'Popular Destinations': 'Destinazioni popolari',
- 'Popular Routes': 'Percorsi più richiesti',
+ 'Popular Routes': 'Tratte più richieste',
  'Price': 'Prezzo',
  'Privacy Policy': 'Informativa sulla privacy',
  'Private Transfer from Dubrovnik Airport to Split and Makarska →': "Transfer privato dall'aeroporto di Dubrovnik a Spalato e Makarska →",

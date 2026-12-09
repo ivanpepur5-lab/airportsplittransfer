@@ -564,13 +564,17 @@ function submitContactForm(e) {
   return false;
 }
 
-// Sticky booking bar (phones). The homepage has its own markup and shows the
-// bar once the hero booking form has scrolled up out of view. Every other page
-// with a booking button (routes, marinas, hotels, services, blog, day trips)
-// gets the same bar built from its first booking button, so the label is
-// already in the page's language: it appears once that button has scrolled
-// away and hides again while a booking form, the closing WhatsApp banner or
-// the footer is on screen, so it never covers the thing it points to.
+// Sticky booking bar (phones and tablets, i.e. below the desktop navigation, where
+// the header "Book Now" button is hidden). The homepage has its own markup and
+// shows the bar once the hero booking form has scrolled up out of view. Every
+// other page gets the same bar, labelled like the header "Book Now" button (so
+// it is already in the page's language) and pointing at the page's own booking
+// button (a trip's booking form on day-trip pages) or, when the page has none
+// (about, contact, vehicles, legal pages), at the header button's target on the
+// homepage. With its own booking button the bar appears once that button has
+// scrolled away; without one it is there from the start. It hides again while
+// a booking form, the closing WhatsApp banner or the footer is on screen, and
+// the cookie notice hides it in CSS, so it never covers the thing it points to.
 (function () {
   if (!("IntersectionObserver" in window)) return;
   let bar = document.getElementById("mobile-cta");
@@ -593,18 +597,21 @@ function submitContactForm(e) {
     document.querySelectorAll(".wa-banner, footer").forEach(function (z) { zio.observe(z); });
   } else if (!bar) {
     const main = document.querySelector("main") || document.body;
-    const src = main.querySelector('a.btn-gold[href*="#booking"], a.trip-hero-cta');
-    // The fleet page's buttons pick a specific vehicle; no bar there.
-    if (!src || src.closest(".fleet-card")) return;
-    const label = src.textContent.replace(/\s+/g, " ").trim();
-    if (!label) return;
+    const navBook = document.querySelector("header .nav-book");
+    if (!navBook) return;
+    let src = main.querySelector('a.btn-gold[href*="#booking"], a.trip-hero-cta');
+    // The fleet page's buttons pick a specific vehicle: they are not the page's booking button.
+    if (src && src.closest(".fleet-card")) src = null;
+    const label = navBook.textContent.replace(/\s+/g, " ").trim();
+    const target = (src || navBook).getAttribute("href");
+    if (!label || !target) return;
     const wa = document.querySelector('.wa-banner a[href*="wa.me"]');
     bar = document.createElement("div");
     bar.className = "mobile-cta";
     bar.id = "mobile-cta";
     const book = document.createElement("a");
     book.className = "mobile-cta-book";
-    book.href = src.getAttribute("href");
+    book.href = target;
     book.textContent = label;
     bar.appendChild(book);
     if (wa) {
@@ -624,20 +631,21 @@ function submitContactForm(e) {
     // footer) is on screen. A button lower down the page (blog articles end with one) also counts
     // as passed once the reader is well into the page and it is not yet in
     // view, so the bar is there while they read rather than only at the end.
-    let passed = false;
+    let passed = !src;
     const blocking = new Set();
     const update = () => bar.classList.toggle("is-visible", passed && blocking.size === 0);
     let ticking = false;
     const check = () => {
       ticking = false;
+      if (!src) { update(); return; }
       const r = src.getBoundingClientRect();
       const inView = r.bottom > 0 && r.top < window.innerHeight;
       passed = !inView && (r.bottom <= 0 || window.scrollY > 700);
       update();
     };
-    window.addEventListener("scroll", () => { if (!ticking) { ticking = true; requestAnimationFrame(check); } }, { passive: true });
+    if (src) window.addEventListener("scroll", () => { if (!ticking) { ticking = true; requestAnimationFrame(check); } }, { passive: true });
     check();
-    const zones = document.querySelectorAll("#booking, #book-trip, .price-cta, .to-airport, .wa-banner, footer");
+    const zones = document.querySelectorAll("#booking, #book-trip, #contact-form, .price-cta, .to-airport, .wa-banner, footer");
     const zio = new IntersectionObserver(function (entries) {
       entries.forEach(e => { if (e.isIntersecting) blocking.add(e.target); else blocking.delete(e.target); });
       update();

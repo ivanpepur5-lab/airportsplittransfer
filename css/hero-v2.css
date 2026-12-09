@@ -22,48 +22,37 @@ body.hero-v2 header::after{
   content:''; position:absolute; left:0; right:0; top:0; height:130px; z-index:-1; pointer-events:none;
   background:linear-gradient(180deg, rgba(8,28,56,0.62) 0%, rgba(8,28,56,0.42) 40%, rgba(8,28,56,0.16) 75%, rgba(8,28,56,0) 100%);
 }
+/* The size, padding and gaps of the bar (68px high, 1320px wide, 32px padding, 20px gaps) are the shared ones from
+   style.css, so "Book Now", the language button and the links sit exactly where they do on every other page.
+   Only the grid differs: there is no logo here (it is in the photo). */
 body.hero-v2.page-home .nav{
-  height:64px; padding:0 32px; max-width:1400px; column-gap:14px;
   grid-template-columns:1fr auto auto auto;
   grid-template-areas:". langflag whatsapp toggle";
 }
-body.hero-v2 .nav-links{gap:28px; font-size:0.94rem; font-weight:500; letter-spacing:0;}
 body.hero-v2 .nav-links a,
 body.hero-v2 .nav-links a.active{color:#fff; text-shadow:0 1px 8px rgba(5,25,50,0.55);}
 body.hero-v2 .nav-links a::after{background:#fff;}
 body.hero-v2 .lang-dropdown-btn{
-  height:38px; color:#fff; background:rgba(8,28,56,0.28); border:1px solid rgba(255,255,255,0.7);
+  color:#fff; background:rgba(8,28,56,0.28); border:1px solid rgba(255,255,255,0.7);
   text-shadow:0 1px 6px rgba(5,25,50,0.5);
 }
 @media (hover:hover) and (pointer:fine){ body.hero-v2 .lang-dropdown-btn:hover{border-color:#fff; background:rgba(8,28,56,0.42);} }
-body.hero-v2 .nav-book{height:38px; background:#0A72E8; color:#fff;}
-@media (hover:hover) and (pointer:fine){ body.hero-v2 .nav-book:hover{background:#075fc4;} }
+/* "Book Now" is not restyled here: it is the same navy button as on every other page. */
+/* laptop widths: the links take the free space left of the buttons (see style.css), as on the other pages */
+@media (min-width:1024px) and (max-width:1279px){
+  body.hero-v2.page-home .nav{grid-template-areas:"links langflag whatsapp toggle";}
+}
 body.hero-v2 .nav-toggle{color:#fff; text-shadow:0 1px 8px rgba(5,25,50,0.55);}
-
-/* laptops: same single row, a little tighter so the links never touch the plane in the photo */
-@media (min-width:1024px) and (max-width:1199px){
-  body.hero-v2.page-home .nav{height:56px; padding:0 20px;}
-  body.hero-v2 .nav-links{gap:16px; font-size:0.84rem;}
-}
-
-/* longer German and Italian link labels: a little tighter on the smallest laptop width so they never meet the language button */
-@media (min-width:1024px) and (max-width:1119px){
-  html:lang(de) body.hero-v2 .nav-links,
-  html:lang(it) body.hero-v2 .nav-links{gap:11px; font-size:0.8rem;}
-}
 
 /* tablet and phone: language button left, menu button right; the logo in the photo sits between them */
 @media (max-width:1023px){
   body.hero-v2.page-home .nav{
-    height:56px; padding:0 12px; column-gap:10px;
     grid-template-columns:auto 1fr auto;
     grid-template-areas:"langflag . toggle";
   }
   body.hero-v2 .lang-dropdown{justify-self:start;}
   /* the button sits on the left here, so the menu opens to the right of it, not off the screen */
   body.hero-v2 .lang-dropdown-menu{left:0; right:auto;}
-  body.hero-v2 .lang-dropdown-btn{height:34px;}
-  body.hero-v2 .nav-toggle{justify-self:end; margin:0;}
 }
 
 /* ---------- Photo ---------- */
@@ -75,9 +64,19 @@ body.page-home main > section.hv{padding:0;}
   background:linear-gradient(180deg,#477ea5 0%,#6ea1cc 25%,#9dbbd6 40%,#577388 52%,#6b7a88 62%,#5a5250 78%,#b09b8d 92%,#fff 100%);
 }
 .hv-media img{display:block; width:100%; height:auto; aspect-ratio:1725 / 887;}
-/* wide screens: keep the form inside the first screen, never crop more than ~6% */
+/* Desktop: the whole booking form is visible as soon as the page opens. The photo is only as tall as the screen
+   allows: 100svh minus the form (its real height, --hv-form) and a margin, plus --hv-overlap, because the form
+   overlaps the lower edge of the photo (ground and the bottom of the vehicles). Never taller than the whole photo
+   (51.42vw) and never cropped by more than about 30% (36vw), so on a very short window the form is cut instead of
+   the vehicles. */
+body.hero-v2{--hv-form:243px; --hv-overlap:58px;}
+@media (min-width:1200px){ body.hero-v2{--hv-form:159px;} }
 @media (min-width:1024px){
-  .hv-media img{height:max(48.4vw, min(51.42vw, calc(100svh - 150px))); object-fit:cover; object-position:50% 30%;}
+  .hv-media img{
+    height:clamp(36vw, calc(100svh - var(--hv-form) - 24px + var(--hv-overlap)), 51.42vw);
+    object-fit:cover; object-position:50% 30%;
+  }
+  .hv-book{margin-top:calc(-1 * var(--hv-overlap));}
 }
 /* the photo dissolves into the exact page background colour */
 .hv-media::after{

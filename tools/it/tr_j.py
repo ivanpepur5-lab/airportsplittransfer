@@ -37,7 +37,7 @@ T.update({
 "No other passengers and no stops unless you ask. We drop you at reception or the charter office.": "Nessun altro passeggero e nessuna fermata, a meno che tu non la chieda. Ti lasciamo alla reception o all'ufficio della società di charter.",
 "ACI Marina Split belongs to the ACI chain of marinas along the Croatian coast and is one of the busiest charter bases in the city. For a first or last night in Split it is hard to beat: the old town, Diocletian's Palace and the Riva are a short walk away, and the ferry port is just across the harbour. Many crews spend an evening in the old town before sailing out to Šolta, Brač or Hvar the next morning.": "L'ACI Marina Split fa parte della catena di marine ACI lungo la costa croata ed è una delle basi charter più trafficate della città. Per la prima o l'ultima notte a Spalato è difficile fare di meglio: il centro storico, il Palazzo di Diocleziano e la Riva sono a pochi passi, e il porto dei traghetti è proprio dall'altra parte del bacino. Molti equipaggi passano una serata in centro prima di salpare la mattina dopo verso Šolta, Brač o Hvar.",
 "Heading somewhere else? See": "Diretto altrove? Scopri",
-"all our routes from Split Airport": "tutti i nostri percorsi dall'aeroporto di Spalato",
+"all our routes from Split Airport": "tutte le nostre tratte dall'aeroporto di Spalato",
 ", or add a": ", oppure aggiungi",
 "before or after your charter.": "prima o dopo il charter.",
 "Private transfer from Split Airport to ACI Marina Trogir on Čiovo: about 15 minutes, fixed price per vehicle, vans for crews of up to 8, meet and greet.": "Transfer privato dall'aeroporto di Spalato all'ACI Marina Trogir su Čiovo: circa 15 minuti, prezzo fisso per veicolo, van per equipaggi fino a 8 persone, accoglienza.",

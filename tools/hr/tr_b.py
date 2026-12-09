@@ -58,7 +58,7 @@ T = {
 # destinations
 "Split Airport Transfers: All Destinations": "Transferi sa Zračne luke Split: sva odredišta",
 "Browse every destination served by Airport Split Transfer from Split Airport, with fixed prices, distances and travel times.": "Sva odredišta do kojih vozimo sa Zračne luke Split, s fiksnim cijenama, udaljenostima i trajanjem vožnje.",
-"Destinations": "Odredišta",
+"Destinations": "Destinacije",
 "How many destinations do you serve from Split Airport?": "Do koliko odredišta vozite sa Zračne luke Split?",
 "Dozens: from Split itself to Dubrovnik and Plitvice Lakes National Park, plus smaller coastal villages and marinas. Use the search box above to find yours.": "Desetke: od samog Splita do Dubrovnika i Nacionalnog parka Plitvička jezera, uz manja mjesta na obali i marine. Svoje odredište pronađite u tražilici iznad.",
 "Is the price the same in both directions?": "Je li cijena ista u oba smjera?",

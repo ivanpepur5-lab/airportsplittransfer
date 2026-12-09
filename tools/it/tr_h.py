@@ -63,7 +63,7 @@ T.update({
 "Since you're already close to Krka, it's worth planning a visit while you're in the area, see": "Visto che sei già vicino a Krka, vale la pena organizzare una visita: scopri",
 "our private day trip to Krka National Park": "la nostra escursione privata al Parco nazionale di Krka",
 ", or check": ", oppure guarda",
-"our other routes from Split Airport": "gli altri nostri percorsi dall'aeroporto di Spalato",
+"our other routes from Split Airport": "le altre nostre tratte dall'aeroporto di Spalato",
 "if you're combining this stay with somewhere else on the coast.": "se abbini questo soggiorno a un'altra località della costa.",
 "All Hotel Transfers": "Tutti i transfer per hotel",
 "Split Airport Transfer to Amphora Hotel Split": "Transfer dall'aeroporto di Spalato all'Amphora Hotel Split",

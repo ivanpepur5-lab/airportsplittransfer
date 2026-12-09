@@ -925,6 +925,8 @@ body.page-daytrip .summary-box select{max-width:100%;}
 .article-body ul{margin:0 0 24px 22px; list-style:disc;}
 .article-body li{margin-bottom:8px;}
 .article-body a{color:var(--gold-text); border-bottom:1px solid var(--gold);}
+/* a button inside an article keeps its own text colour (the rule above made the "Book Your Transfer" text navy on navy) */
+.article-body a.btn{color:#FFFFFF; border-bottom-color:var(--cta);}
 
 /* ============ FAQ ============ */
 .faq-list{max-width:760px;}
@@ -989,10 +991,18 @@ body.page-daytrip .summary-box select{max-width:100%;}
 /* ============ TRUST STRIP ============ */
 .trust-strip{display:grid; grid-template-columns:repeat(3,1fr); border-top:1px solid var(--line); border-bottom:1px solid var(--line);}
 /* Many strips carry four items: keep them on one row instead of dropping
-   the fourth into an otherwise empty second row. */
-.trust-strip:has(> .trust-item:nth-child(4)){grid-template-columns:repeat(4,1fr);}
+   the fourth into an otherwise empty second row. minmax(0,1fr) lets a column shrink below its longest word and
+   overflow-wrap lets a word that does not fit break, instead of pushing the page sideways (the Swedish
+   "Naturupplevelse" at 1.8rem made the Krka page scroll sideways on tablets). Nothing changes where every word fits. */
+.trust-strip:has(> .trust-item:nth-child(4)){grid-template-columns:repeat(4,minmax(0,1fr));}
+.trust-item b{overflow-wrap:anywhere;}
+/* tablets: four narrow columns, so a little less padding and a slightly smaller figure keep long words whole */
+@media (min-width:641px) and (max-width:900px){
+  .trust-strip:has(> .trust-item:nth-child(4)) > .trust-item{padding-left:12px; padding-right:12px;}
+  .trust-strip:has(> .trust-item:nth-child(4)) > .trust-item b{font-size:1.45rem;}
+}
 @media (max-width:640px){
-  .trust-strip:has(> .trust-item:nth-child(4)){grid-template-columns:1fr 1fr;}
+  .trust-strip:has(> .trust-item:nth-child(4)){grid-template-columns:repeat(2,minmax(0,1fr));}
   .trust-strip:has(> .trust-item:nth-child(4)) > .trust-item:nth-child(3){border-left:none;}
   .trust-strip:has(> .trust-item:nth-child(4)) > .trust-item:nth-child(n+3){border-top:1px solid var(--line);}
 }
@@ -1034,7 +1044,7 @@ fieldset:first-of-type{padding-top:0; border-top:none;}
 legend{float:left; width:100%; font-size:0.95rem; letter-spacing:0; text-transform:none; color:var(--cream); font-weight:600; margin-bottom:16px; padding:0;}
 legend + *{clear:both;}
 
-.form-row{display:grid; grid-template-columns:1fr 1fr; gap:18px; margin-bottom:18px;}
+.form-row{display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:18px; margin-bottom:18px;}
 .field{display:flex; flex-direction:column; gap:7px;}
 .field label{font-size:0.78rem; font-weight:500; letter-spacing:0; text-transform:none; color:var(--gray);}
 .field input, .field select, .field textarea{
@@ -1672,13 +1682,15 @@ header.is-scrolled .brand-logo{transform:scale(.92);}
 }
 .route-cta + .section-tight{padding-top:0;}
 
-/* --- Homepage: sticky booking bar on phones ---
-   Slides up once the hero booking form has scrolled out of view (main.js
-   toggles .is-visible), so booking is always one tap away. Phones only. */
+/* --- Sticky "Book Now" bar on phones and tablets (every page) ---
+   Slides up once the page's own booking button or form has been passed (main.js toggles .is-visible; on pages
+   without a booking button it is there from the start) and hides again while a booking form, the WhatsApp
+   banner, the footer or the cookie notice is on screen, so it never covers what it points to. Below the
+   desktop navigation (1024px), where the header "Book Now" button is hidden. Desktop never gets it. */
 .mobile-cta{display:none;}
-@media (max-width:640px){
+@media (max-width:1023px){
   .mobile-cta{
-    display:flex; gap:10px;
+    display:flex; gap:10px; justify-content:center;
     position:fixed; left:0; right:0; bottom:0; z-index:150;
     padding:8px 16px calc(8px + env(safe-area-inset-bottom));
     background:#fff;
@@ -1689,7 +1701,7 @@ header.is-scrolled .brand-logo{transform:scale(.92);}
   .mobile-cta.is-visible{transform:none; visibility:visible; transition:transform .25s ease;}
   .mobile-cta-book{
     flex:1 1 auto; display:flex; align-items:center; justify-content:center;
-    min-height:46px; border-radius:8px;
+    min-height:46px; border-radius:8px; padding:0 12px; max-width:480px; text-align:center;
     background:var(--cta); color:#fff;
     font-weight:600; font-size:1rem; text-decoration:none;
   }
@@ -1698,9 +1710,12 @@ header.is-scrolled .brand-logo{transform:scale(.92);}
     min-height:46px; border-radius:8px;
     border:1px solid var(--cream); color:var(--cream);
   }
-  body.page-home footer{padding-bottom:100px;}
+  /* room under the footer so the bar never hides its last line */
+  body footer{padding-bottom:100px;}
+  /* the cookie notice sits in the same place: the bar waits until it has been answered */
+  body:has(.klaro .cookie-notice:not(.cookie-notice-hidden)) .mobile-cta{visibility:hidden !important;}
 }
-@media (max-width:640px) and (prefers-reduced-motion:reduce){
+@media (max-width:1023px) and (prefers-reduced-motion:reduce){
   .mobile-cta, .mobile-cta.is-visible{transition:none;}
 }
 
@@ -2154,6 +2169,17 @@ header.is-scrolled, body.page-home header.is-scrolled{box-shadow:0 8px 24px rgba
 .lang-dropdown-menu{border-radius:8px; box-shadow:0 12px 32px rgba(16,36,59,0.14);}
 .lang-option{border-radius:6px;}
 @media (max-width:1100px){ .nav-links{gap:18px; font-size:0.86rem;} .nav-book{padding:0 14px;} }
+/* Laptop widths: the seven links sit between the logo and the buttons (not centred on the whole header, which left
+   too little room on the side of the wider button group) and are a little tighter, so even the long German and
+   Italian labels never touch the logo or the language button. From 1280px they are centred on the header again. */
+@media (min-width:1024px) and (max-width:1279px){
+  .nav-links{position:static; transform:none; max-width:none; grid-area:links; justify-self:center; gap:14px; font-size:0.82rem;}
+}
+/* German and Italian labels are longer: on the narrower desktop widths they must not run into the language button
+   (on 1024 px wide screens the German links overlapped it on every page). */
+@media (min-width:1024px) and (max-width:1199px){
+  html:lang(de) .nav-links, html:lang(it) .nav-links{gap:10px; font-size:0.8rem;}
+}
 @media (max-width:1023px){
   .nav{height:60px; padding:0 16px 0 14px;}
   .brand-logo, body.page-home .brand-logo{height:40px;}

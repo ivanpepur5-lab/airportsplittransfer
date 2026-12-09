@@ -143,9 +143,14 @@ For each new page:
 4. Match the site's existing i18n conventions exactly (copy the markup
    from an existing `de/`, `sv/` and `no/` page of the same type):
    - `<html lang="de">` / `<html lang="sv">` / `<html lang="no">`
-   - Translated nav labels (nav-links and mobile-nav — "Startseite/Beliebte
-     Reiseziele/..." for German, "Startsida/Populära Resmål/..." for
-     Swedish, "Hjem/Populære Reisemål/..." for Norwegian)
+   - Translated nav labels: copy the nav-links, mobile-nav and footer
+     "Quick Links" blocks unchanged from an existing page of the same
+     language. Every page has the same seven top-bar items in the same
+     order (Airport Transfers, Hotels, Day Trips, Destinations, Vehicles,
+     About Us, Contact; no Home link, the logo goes home) and the same
+     mobile menu and footer links. Footer wording: Routes = "Strecken" /
+     "rutter" / "ruter" / "rute" / "tratte", Destinations = "Reiseziele" /
+     "Resmål" / "Reisemål" / "Destinacije" / "Destinazioni".
    - JSON-LD `BreadcrumbList` `name`/`item` values translated and pointed
      at the `/de/`, `/sv/` or `/no/` URLs
    - Internal links inside the body point at the same language's version
