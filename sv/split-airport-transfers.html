@@ -37,8 +37,8 @@
 <script src="../js/consent-gate.js?v=378275251b" data-base="../" defer></script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#ffffff">
-<title>Split flygplats transfer &amp; taxi | Privat, fast pris</title>
-<meta name="description" content="Privata transfers och taxi från Split flygplats till fast pris: lokala engelsktalande förare, flygspårning, dörr-till-dörr-service och tillgängligt dygnet runt.">
+<title>Taxi Split flygplats | Privata transfers till fast pris</title>
+<meta name="description" content="Förboka en privat taxi från Split flygplats (SPU) till fast pris per fordon. Du ser priset innan du skickar förfrågan. Din förare följer ditt flyg.">
 <link rel="canonical" href="https://airportsplittransfer.com/sv/split-airport-transfers">
 <link rel="alternate" hreflang="en" href="https://airportsplittransfer.com/split-airport-transfers">
 <link rel="alternate" hreflang="de" href="https://airportsplittransfer.com/de/split-airport-transfers">
@@ -47,8 +47,8 @@
 <link rel="alternate" hreflang="hr" href="https://airportsplittransfer.com/hr/split-airport-transfers">
 <link rel="alternate" hreflang="it" href="https://airportsplittransfer.com/it/split-airport-transfers">
 <link rel="alternate" hreflang="x-default" href="https://airportsplittransfer.com/split-airport-transfers">
-<meta property="og:title" content="Split flygplats transfer &amp; taxi | Privat, fast pris">
-<meta property="og:description" content="Privata transfers och taxi från Split flygplats till fast pris: lokala engelsktalande förare, flygspårning, dörr-till-dörr-service och tillgängligt dygnet runt.">
+<meta property="og:title" content="Taxi Split flygplats | Privata transfers till fast pris">
+<meta property="og:description" content="Förboka en privat taxi från Split flygplats (SPU) till fast pris per fordon. Du ser priset innan du skickar förfrågan. Din förare följer ditt flyg.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://airportsplittransfer.com/sv/split-airport-transfers">
 <meta property="og:site_name" content="Airport Split Transfer">
@@ -81,10 +81,31 @@
     .hero{padding:86px 24px 50px;}
   }
   .faq-item{margin-bottom:18px;}
+  /* Taxi landing page: comparison cards, six-step process, two reviews. Page-scoped, no shared CSS touched. */
+  .cmp-grid{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:24px; align-items:stretch;}
+  .cmp-card{background:var(--bg); border:1px solid var(--line); border-radius:16px; padding:30px 28px;}
+  .cmp-card--ours{background:var(--bg-2); border-color:var(--navy); box-shadow:inset 0 3px 0 var(--navy);}
+  .cmp-card h3{font-size:1.15rem; line-height:1.3; margin-bottom:18px;}
+  .cmp-list{list-style:none; margin:0; padding:0; display:grid; gap:12px;}
+  .cmp-list li{position:relative; padding-left:28px; color:var(--gray); font-size:0.95rem; line-height:1.55;}
+  .cmp-list li::before{content:""; position:absolute; left:4px; top:0.3em; width:6px; height:11px; border:solid var(--navy); border-width:0 2px 2px 0; transform:rotate(45deg);}
+  .cmp-card:not(.cmp-card--ours) .cmp-list li::before{left:3px; top:0.62em; width:7px; height:7px; border:0; border-radius:50%; background:var(--gray); transform:none;}
+  .cmp-note{max-width:720px; margin:28px auto 0; text-align:center; color:var(--gray); font-size:0.95rem; line-height:1.6;}
+  .cmp-note a{color:var(--navy); text-decoration:underline; text-underline-offset:3px;}
+  .process-grid--6{grid-template-columns:repeat(3,minmax(0,1fr));}
+  .testi-grid--2{grid-template-columns:repeat(2,minmax(0,1fr)); max-width:860px; margin:0 auto;}
+  @media (max-width:900px){
+    .process-grid--6{grid-template-columns:repeat(2,minmax(0,1fr));}
+    .testi-grid--2{grid-template-columns:1fr; max-width:none;}
+  }
+  @media (max-width:760px){
+    .cmp-grid{grid-template-columns:1fr;}
+    .cmp-card{padding:24px 20px;}
+  }
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Hem","item":"https://airportsplittransfer.com/sv/"},{"@type":"ListItem","position":2,"name":"Taxi Split flygplats","item":"https://airportsplittransfer.com/sv/split-airport-transfers"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","serviceType":"Flygplatstaxi","name":"Taxi Split flygplats","provider":{"@type":"LocalBusiness","name":"Airport Split Transfer"},"areaServed":["Split","Trogir","Omiš","Makarska","Šibenik","Zadar","Novalja"]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Hur mycket kostar en taxi från Split flygplats?", "acceptedAnswer": {"@type": "Answer", "text": "Våra förbokade privata transfers från Split flygplats kostar från €45 per fordon för en sedan (upp till 4 passagerare) och €60 för en van (upp till 8 passagerare). Slutpriset beror på resmål och fordon: du ser det i bokningsformuläret, eller så bekräftar vi det på WhatsApp eller per telefon före resan. Bränsle, vägavgifter och mottagande på flygplatsen ingår, utan dolda avgifter. Taxibilarna i taxikön på flygplatsen är något annat: de kör på taxameter, så priset blir känt först när resan är slut. För en jämförelse, se vår guide till taxipriser på Split flygplats."}}, {"@type": "Question", "name": "Var lämnar chauffören av mig?", "acceptedAnswer": {"@type": "Answer", "text": "Där du vill: på adressen till ditt boende eller hotell, i centrum av den ort du väljer eller på en annan adress du anger. På sommaren kan det alltid bli förseningar i trafiken, så räkna med lite extra tid."}}, {"@type": "Question", "name": "Hur lång tid tar det från Split flygplats till Splits centrum?", "acceptedAnswer": {"@type": "Answer", "text": "Resan från Split flygplats till Splits centrum tar cirka 25–30 minuter under normala trafikförhållanden."}}, {"@type": "Question", "name": "Kan ni köra mig från Split flygplats till gamla stan eller färjehamnen?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Båda ligger i centrum, ungefär 25–30 minuter från flygplatsen. Stora delar av gamla stan är bilfria, så din chaufför stannar vid den närmaste punkt en bil kan nå och du går sista biten. Skriv till oss på WhatsApp så bekräftar vi det fasta priset."}}, {"@type": "Question", "name": "Erbjuder ni transfer till Trogir, Omiš, Makarska och andra kuststäder?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Vi kör privata transfers till fast pris från Split flygplats till Trogir, Omiš, Makarska, Šibenik, Zadar, Novalja och alla andra större städer längs den dalmatiska kusten."}}, {"@type": "Question", "name": "Är priset verkligen fast, utan dolda avgifter?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Priset avtalas innan du reser, baserat på fordonsklass istället för taxameter, och inkluderar redan vägavgifter, bränsle och mottagande vid ankomst."}}, {"@type": "Question", "name": "Vad händer om mitt flyg blir försenat?", "acceptedAnswer": {"@type": "Answer", "text": "Vi följer ditt flygnummer i realtid, så din förare anpassar upphämtningen automatiskt. Det tillkommer ingen extra kostnad vid flygförseningar: på flygplatsen är de första 60 minuterna efter landning gratis, och vid upphämtning från en adress väntar föraren upp till 15 minuter efter den bokade tiden."}}, {"@type": "Question", "name": "Kan jag boka en returresa från mitt hotell till Split flygplats?", "acceptedAnswer": {"@type": "Answer", "text": "Ja, välj \"Retur\" vid bokning för att schemalägga båda resorna tillsammans. 5 % rabatt på returtransfer."}}, {"@type": "Question", "name": "Vilka fordon finns tillgängliga för transfer från Split flygplats?", "acceptedAnswer": {"@type": "Answer", "text": "Vi erbjuder en Škoda Superb sedan (1–4 passagerare), en Mercedes-Benz V-Class (1–7 passagerare) och en Renault Trafic (1–8 passagerare), alla till fast pris per fordon."}}, {"@type": "Question", "name": "Hur bokar jag en taxi från Split flygplats?", "acceptedAnswer": {"@type": "Answer", "text": "Skriv till oss på WhatsApp eller ring och uppge upphämtningsplats, destination, datum, tid och antal passagerare. Vi svarar inom några minuter och bekräftar ett fast pris före resan. Inget konto eller ingen deposition krävs för att reservera."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Hur mycket kostar en taxi från Split flygplats?", "acceptedAnswer": {"@type": "Answer", "text": "Priset beror på ditt resmål och vilket fordon du väljer, och bokningsformuläret visar det innan du skickar din förfrågan. Till Splits centrum eller färjehamnen börjar det fasta priset på €45 för en sedan (upp till 4 passagerare) och €60 för en van (Mercedes-Benz V-Class upp till 7, Renault Trafic upp till 8 passagerare). Vägavgifter, bränsle och mottagande i ankomsthallen ingår. Vad en taxi i taxikön på flygplatsen kostar beror på taxibolagets taxa eller taxameter, så fråga föraren innan ni åker. Typiska priser hittar du i vår guide till taxipriser från Split flygplats."}}, {"@type": "Question", "name": "Vad är skillnaden mellan en förbokad taxi och taxikön på flygplatsen?", "acceptedAnswer": {"@type": "Answer", "text": "Med en förbokad transfer ser du priset och väljer fordon före resan, din förare följer ditt flyg och möter dig på flygplatsen, och din bokning bekräftas via e-post. I taxikön tar du en ledig taxi när du har landat, utan att boka, och priset beror på taxibolagets taxa eller taxameter. Vilket som är bäst beror på hur mycket du vill ordna i förväg. Se jämförelsen ovan."}}, {"@type": "Question", "name": "Är transfern privat eller delad?", "acceptedAnswer": {"@type": "Answer", "text": "Privat. Fordonet bokas bara för dig och ditt sällskap, inte som en delad shuttle, och föraren kör dig direkt till din adress."}}, {"@type": "Question", "name": "Är priset per person eller per fordon?", "acceptedAnswer": {"@type": "Answer", "text": "Per fordon. Det fasta priset gäller hela fordonet, så en fullsatt bil kostar lika mycket som att resa ensam. Det inkluderar chaufför, bränsle, vägavgifter, mottagande i ankomsthallen och bilbarnstolar på begäran. En returresa som bokas tillsammans med utresan ger automatiskt 5% rabatt. Extra stopp eller väntetid utöver det som ingår kan debiteras extra, och vi meddelar alltid beloppet i förväg."}}, {"@type": "Question", "name": "Måste jag betala handpenning?", "acceptedAnswer": {"@type": "Answer", "text": "Nej. Du behöver varken konto eller handpenning för att boka. Om du inte har avtalat ett annat betalningssätt i förväg betalar du chauffören på resdagen, med kort eller kontant."}}, {"@type": "Question", "name": "Hur får jag bekräftelse på min bokning?", "acceptedAnswer": {"@type": "Answer", "text": "När du skickar bokningsformuläret skickar du en bokningsförfrågan till oss. Din bokning är bekräftad när du får vårt bekräftelsemejl med upphämtningsdetaljerna, så kontrollera att din e-postadress stämmer. Om du inte får något mejl, kontakta oss via WhatsApp, telefon eller info@airportsplittransfer.com."}}, {"@type": "Question", "name": "Vad händer om mitt flyg blir försenat?", "acceptedAnswer": {"@type": "Answer", "text": "Om du anger ditt flightnummer följer vi ditt flyg och anpassar upphämtningen efter den faktiska landningstiden. Flygförseningar debiteras inte extra, och de första 60 minuterna efter landning är utan väntetidsavgift. Vid upphämtning från en adress väntar föraren upp till 15 minuter efter den bokade tiden."}}, {"@type": "Question", "name": "Hur lång tid tar det från Split flygplats till Splits centrum?", "acceptedAnswer": {"@type": "Answer", "text": "Cirka 30 minuter i normal trafik. I sommartrafik kan det ta längre tid, upp till ungefär 45 minuter till färjehamnen, så räkna med extra tid. Stora delar av gamla stan är gågata, så föraren stannar vid närmaste punkt som en bil kan nå och du går det sista stycket. Se sidan för rutten till Split för mer information."}}]}</script>
 </head>
 <body class="">
 <!--email_off-->
@@ -141,15 +162,15 @@
 <main>
 <section class="hero">
   <div class="breadcrumb reveal">
-    <a href="index.html">Hem</a><span>/</span>Flygplatstransfer Split
+    <a href="index.html">Hem</a><span>/</span>Taxi Split Flygplats
   </div>
   <div class="hero-content">
     <div class="eyebrow reveal">Privat Flygplatstaxi</div>
-    <h1 class="reveal">Transfer och taxi från Split flygplats till fast pris</h1>
-    <p class="lead reveal">Boka en privat taxi från Split flygplats till Split, Trogir, Omiš, Makarska och resmål längs hela dalmatiska kusten. Fasta priser, professionella lokala engelsktalande förare, flygövervakning och bekväma transfers från dörr till dörr, dygnet runt (24/7).</p>
+    <h1 class="reveal">Taxi från Split flygplats: privata transfers till fast pris</h1>
+    <p class="lead reveal">Förboka en privat taxi från Split flygplats (SPU) till ditt hotell, din lägenhet, färjehamnen eller valfritt resmål i Dalmatien. Vår webbplats visar det fasta priset per fordon innan du skickar din bokningsförfrågan.</p>
     <div class="hero-actions reveal">
-      <a href="https://wa.me/385917856056" target="_blank" rel="noopener" class="btn btn-gold btn-hero"><span class="btn-icon"><svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M17.6 6.3A8.9 8.9 0 0 0 12 4a9 9 0 0 0-7.8 13.4L3 21l3.7-1.2A9 9 0 0 0 12 21a9 9 0 0 0 5.6-14.7ZM12 19.5a7.4 7.4 0 0 1-3.8-1l-.3-.2-2.3.7.7-2.2-.2-.3A7.5 7.5 0 1 1 19.5 12 7.4 7.4 0 0 1 12 19.5Zm4.1-5.6c-.2-.1-1.3-.7-1.5-.7s-.4-.1-.5.1-.5.7-.6.8-.2.2-.4.1a6.1 6.1 0 0 1-1.8-1.1 6.8 6.8 0 0 1-1.2-1.5c-.1-.2 0-.3.1-.4l.3-.4.2-.3a.5.5 0 0 0 0-.4c0-.1-.5-1.3-.7-1.7s-.4-.4-.5-.4h-.5a.9.9 0 0 0-.6.3 2.7 2.7 0 0 0-.9 2.1 4.8 4.8 0 0 0 1 2.5 10.9 10.9 0 0 0 4.2 3.7c.6.2 1 .4 1.4.5a3.4 3.4 0 0 0 1.5.1 2.5 2.5 0 0 0 1.6-1.1 1.9 1.9 0 0 0 .1-1.1c-.1-.1-.2-.2-.4-.3Z"/></svg></span>Chatta på WhatsApp</a>
-      <a href="tel:+385917856056" class="btn btn-outline btn-hero"><span class="btn-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>Ring nu</a>
+      <a href="index.html#booking" class="btn btn-gold btn-hero">Se pris och boka online</a>
+      <a href="https://wa.me/385917856056" target="_blank" rel="noopener" class="btn btn-outline btn-hero"><span class="btn-icon"><svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M17.6 6.3A8.9 8.9 0 0 0 12 4a9 9 0 0 0-7.8 13.4L3 21l3.7-1.2A9 9 0 0 0 12 21a9 9 0 0 0 5.6-14.7ZM12 19.5a7.4 7.4 0 0 1-3.8-1l-.3-.2-2.3.7.7-2.2-.2-.3A7.5 7.5 0 1 1 19.5 12 7.4 7.4 0 0 1 12 19.5Zm4.1-5.6c-.2-.1-1.3-.7-1.5-.7s-.4-.1-.5.1-.5.7-.6.8-.2.2-.4.1a6.1 6.1 0 0 1-1.8-1.1 6.8 6.8 0 0 1-1.2-1.5c-.1-.2 0-.3.1-.4l.3-.4.2-.3a.5.5 0 0 0 0-.4c0-.1-.5-1.3-.7-1.7s-.4-.4-.5-.4h-.5a.9.9 0 0 0-.6.3 2.7 2.7 0 0 0-.9 2.1 4.8 4.8 0 0 0 1 2.5 10.9 10.9 0 0 0 4.2 3.7c.6.2 1 .4 1.4.5a3.4 3.4 0 0 0 1.5.1 2.5 2.5 0 0 0 1.6-1.1 1.9 1.9 0 0 0 .1-1.1c-.1-.1-.2-.2-.4-.3Z"/></svg></span>Chatta på WhatsApp</a>
     </div>
   </div>
 </section>
@@ -188,8 +209,80 @@
         <div><b>Kostnadsfri Avbokning</b><span>Planer ändras, ingen avgift</span></div>
       </div>
     </div>
-    <p class="reveal" style="text-align:center; color:var(--gray); max-width:640px; margin:28px auto 0;">Osäker på vilket alternativ som passar dig? Läs vår <a href="blog/split-airport-transfer-guide.html" style="color:var(--navy); text-decoration:underline; text-underline-offset:3px;">guide till transfer från Split flygplats</a> för att jämföra taxi, buss och privat transfer.</p>
-    <div class="price-cta reveal" style="margin:32px 0 0;">
+  </div>
+</section>
+
+<section id="taxi-vs-rank" style="scroll-margin-top:100px;">
+  <div class="wrap">
+    <div class="section-head center reveal">
+      <div class="eyebrow">Jämför dina alternativ</div>
+      <h2 style="font-size:1.8rem;">Förbokad taxi från Split flygplats eller taxikön på flygplatsen</h2>
+      <p>Båda tar dig från Split flygplats in till stan. Så här skiljer de sig åt, så att du kan välja det som passar din resa.</p>
+    </div>
+    <div class="cmp-grid">
+      <div class="cmp-card cmp-card--ours reveal">
+        <h3>Airport Split Transfer: förbokad transfer</h3>
+        <ul class="cmp-list">
+          <li>Priset visas innan du skickar din bokningsförfrågan.</li>
+          <li>Ett fast pris per fordon, inte per person.</li>
+          <li>Du väljer fordonsklass: för upp till 4, 7 eller 8 passagerare.</li>
+          <li>Flygövervakning när du anger ditt flightnummer.</li>
+          <li>Din förare möter dig på flygplatsen.</li>
+          <li>Din bokning bekräftas via e-post.</li>
+        </ul>
+      </div>
+      <div class="cmp-card reveal">
+        <h3>Taxikön på flygplatsen</h3>
+        <ul class="cmp-list">
+          <li>Du kan ta en ledig taxi när du har landat, utan att boka i förväg.</li>
+          <li>Priset beror på taxibolagets gällande taxa eller taxameter.</li>
+          <li>Låt föraren bekräfta priset innan ni åker.</li>
+        </ul>
+      </div>
+    </div>
+    <p class="cmp-note reveal">Vilket som passar bäst beror på hur mycket du vill ordna i förväg. Typiska priser hittar du i vår <a href="blog/split-airport-taxi-prices.html">guide till taxipriser från Split flygplats</a>. Vill du jämföra alla sätt att ta sig in till stan, även bussen, läs vår <a href="blog/split-airport-transfer-guide.html">guide till transfer från Split flygplats</a>.</p>
+  </div>
+</section>
+
+<section class="bg-2">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">Så fungerar upphämtningen</div>
+      <h2 style="font-size:1.8rem;">Så fungerar din upphämtning på flygplatsen</h2>
+    </div>
+    <div class="process-grid process-grid--6">
+      <div class="process-step reveal">
+        <span class="process-num">01</span>
+        <h3>Ange din resa</h3>
+        <p>Ange upphämtningsplats, destination, datum, tid och antal passagerare i bokningsformuläret.</p>
+      </div>
+      <div class="process-step reveal">
+        <span class="process-num">02</span>
+        <h3>Ange ditt flightnummer</h3>
+        <p>Ange ditt flightnummer vid upphämtning på flygplatsen, så att vi kan följa den faktiska landningstiden.</p>
+      </div>
+      <div class="process-step reveal">
+        <span class="process-num">03</span>
+        <h3>Se priset, skicka din förfrågan</h3>
+        <p>Det fasta priset visas innan du skickar. När du skickar formuläret skickar du en bokningsförfrågan till oss.</p>
+      </div>
+      <div class="process-step reveal">
+        <span class="process-num">04</span>
+        <h3>Få din bekräftelse</h3>
+        <p>Din bokning är bekräftad när du får vårt bekräftelsemejl med upphämtningsdetaljerna.</p>
+      </div>
+      <div class="process-step reveal">
+        <span class="process-num">05</span>
+        <h3>Vi följer ditt flyg</h3>
+        <p>Din förare följer ditt flyg och anpassar upphämtningstiden om det blir försenat.</p>
+      </div>
+      <div class="process-step reveal">
+        <span class="process-num">06</span>
+        <h3>Möt din förare i ankomsthallen</h3>
+        <p>Din förare väntar på dig i ankomsthallen. De första 60 minuterna efter landning är kostnadsfria.</p>
+      </div>
+    </div>
+    <div class="price-cta reveal" style="margin:44px 0 0;">
       <p>Ange din upphämtnings- och destinationsadress så ser du ditt fasta pris direkt.</p>
       <a href="index.html#booking" class="btn btn-gold">Se transferpris &amp; boka online</a>
     </div>
@@ -199,15 +292,15 @@
 <section>
   <div class="wrap">
     <div class="section-head reveal" style="display:flex; align-items:baseline; justify-content:space-between; max-width:none; flex-wrap:wrap; gap:16px;">
-      <div><div class="eyebrow">Populära Resmål</div><h2 style="font-size:1.8rem;">Taxi Från Split Flygplats Till Varje Kuststad</h2></div>
-      <a href="destinations.html" class="link" style="font-size:0.76rem; letter-spacing:0.1em; text-transform:uppercase; color:var(--cream); border-bottom:1px solid var(--gold); padding-bottom:2px;">Visa Alla Resmål &rarr;</a>
+      <div><div class="eyebrow">Populära rutter</div><h2 style="font-size:1.8rem;">Taxi från Split flygplats till den dalmatiska kusten</h2></div>
+      <a href="destinations.html" class="link" style="font-size:0.76rem; letter-spacing:0.1em; text-transform:uppercase; color:var(--cream); border-bottom:1px solid var(--gold); padding-bottom:2px;">Visa Alla Resmål →</a>
     </div>
     <div class="dest-grid">
       <a href="destinations/split.html" class="dest-card reveal">
         <h3>Split</h3>
       </a>
       <a href="destinations/trogir.html" class="dest-card reveal">
-        <h3>Trogir</h3>
+        <h3>Trogirs</h3>
       </a>
       <a href="destinations/omis.html" class="dest-card reveal">
         <h3>Omiš</h3>
@@ -216,7 +309,7 @@
         <h3>Makarska</h3>
       </a>
       <a href="destinations/sibenik.html" class="dest-card reveal">
-        <h3>Šibenik</h3>
+        <h3>Šibeniks</h3>
       </a>
       <a href="destinations/zadar.html" class="dest-card reveal">
         <h3>Zadar</h3>
@@ -225,6 +318,7 @@
         <h3>Novalja</h3>
       </a>
     </div>
+    <p class="cmp-note reveal" style="margin-top:28px;">Bor du på ett visst hotell? Se våra <a href="hotel-transfers.html">hotelltransfers från Split flygplats</a>.</p>
   </div>
 </section>
 
@@ -232,53 +326,50 @@
   <div class="wrap">
     <div class="section-head center reveal">
       <div class="eyebrow">Våra Fordon</div>
-      <h2 style="font-size:1.8rem;">Tre Fordon, Ett Fast Pris</h2>
+      <h2 style="font-size:1.8rem;">Tre fordon, fast pris per fordon</h2>
     </div>
     <div class="fleet-layout">
     <div class="fleet-grid">
       <div class="fleet-card reveal">
         <div class="fleet-media"><picture><source media="(max-width:640px), (min-width:901px)" srcset="../assets/vehicle-skoda-sm.avif?v=2" type="image/avif"><source media="(max-width:640px), (min-width:901px)" srcset="../assets/vehicle-skoda-sm.webp?v=2" type="image/webp"><source srcset="../assets/vehicle-skoda.avif?v=2" type="image/avif"><source srcset="../assets/vehicle-skoda.webp?v=2" type="image/webp"><img src="../assets/vehicle-skoda.webp?v=2" alt="Vit Škoda Superb för privata transfers från Split flygplats" width="1600" height="900" loading="lazy" decoding="async"></picture></div>
         <div class="fleet-body">
-          <span class="fleet-class">Vit &middot; Executive Sedan</span>
-          <h3>Sedan</h3>
+          <span class="fleet-class">Vit · Business-limousin</span>
+          <h3>Limousin</h3>
           <p class="fleet-model">Škoda Superb eller likvärdig</p>
           <div class="fleet-spec-icons">
             <span class="fleet-spec-icon"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="8" r="3.4" stroke="currentColor" stroke-width="1.6"/><path d="M5 20c0-4 3-6.5 7-6.5s7 2.5 7 6.5" stroke="currentColor" stroke-width="1.6"/></svg>1–4</span>
-            <span class="fleet-spec-icon"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="6" y="8" width="12" height="12" rx="1.5" stroke="currentColor" stroke-width="1.6"/><path d="M9 8V6a3 3 0 0 1 6 0v2" stroke="currentColor" stroke-width="1.6"/></svg>3</span>
             <span class="fleet-spec-icon"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 3v18M4.5 7.5l15 9M19.5 7.5l-15 9" stroke="currentColor" stroke-width="1.6"/></svg>AC</span>
           </div>
-          <p class="fleet-sub">En elegant sedan för ensamresenärer, par och affärsresor: tyst, bekväm och snabb i trafiken.</p>
-          <a href="https://wa.me/385917856056" target="_blank" rel="noopener" class="btn btn-outline btn-block">Chatta på WhatsApp</a>
+          <p class="fleet-sub">Upp till 4 passagerare. En privat sedan för ensamresenärer, par eller små familjer. Bilbarnstolar ingår utan kostnad på begäran.</p>
+          <a href="index.html#booking" class="btn btn-outline btn-block">Se pris och boka</a>
         </div>
       </div>
       <div class="fleet-card reveal">
         <div class="fleet-media"><picture><source media="(max-width:640px), (min-width:901px)" srcset="../assets/vehicle-vclass-sm.avif?v=2" type="image/avif"><source media="(max-width:640px), (min-width:901px)" srcset="../assets/vehicle-vclass-sm.webp?v=2" type="image/webp"><source srcset="../assets/vehicle-vclass.avif?v=2" type="image/avif"><source srcset="../assets/vehicle-vclass.webp?v=2" type="image/webp"><img src="../assets/vehicle-vclass.webp?v=2" alt="Svart Mercedes-Benz V-Class för grupptransfers från Split flygplats" width="1600" height="900" loading="lazy" decoding="async"></picture></div>
         <div class="fleet-body">
-          <span class="fleet-class">Svart &middot; Premium-Van</span>
+          <span class="fleet-class">Svart · Premium-van</span>
           <h3>Business-Van</h3>
           <p class="fleet-model">Mercedes-Benz V-Class</p>
           <div class="fleet-spec-icons">
             <span class="fleet-spec-icon"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="8" r="3.4" stroke="currentColor" stroke-width="1.6"/><path d="M5 20c0-4 3-6.5 7-6.5s7 2.5 7 6.5" stroke="currentColor" stroke-width="1.6"/></svg>1–7</span>
-            <span class="fleet-spec-icon"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="6" y="8" width="12" height="12" rx="1.5" stroke="currentColor" stroke-width="1.6"/><path d="M9 8V6a3 3 0 0 1 6 0v2" stroke="currentColor" stroke-width="1.6"/></svg>7</span>
             <span class="fleet-spec-icon"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 3v18M4.5 7.5l15 9M19.5 7.5l-15 9" stroke="currentColor" stroke-width="1.6"/></svg>AC</span>
           </div>
-          <p class="fleet-sub">Flottans flaggskepp: läderklädsel, gott om utrymme och en känsla av privatchaufför för familjer och mindre grupper.</p>
-          <a href="https://wa.me/385917856056" target="_blank" rel="noopener" class="btn btn-outline btn-block">Chatta på WhatsApp</a>
+          <p class="fleet-sub">Upp till 7 passagerare. Luftkonditionering och wifi för passagerare. Bilbarnstolar ingår utan kostnad på begäran.</p>
+          <a href="index.html#booking" class="btn btn-outline btn-block">Se pris och boka</a>
         </div>
       </div>
       <div class="fleet-card reveal">
-        <div class="fleet-media"><picture><source media="(max-width:640px), (min-width:901px)" srcset="../assets/vehicle-trafic-sm.avif?v=2" type="image/avif"><source media="(max-width:640px), (min-width:901px)" srcset="../assets/vehicle-trafic-sm.webp?v=2" type="image/webp"><source srcset="../assets/vehicle-trafic.avif?v=2" type="image/avif"><source srcset="../assets/vehicle-trafic.webp?v=2" type="image/webp"><img src="../assets/vehicle-trafic.webp?v=2" alt="Vit Renault Trafic för större grupptransfers från Split" width="1600" height="900" loading="lazy" decoding="async"></picture></div>
+        <div class="fleet-media"><picture><source media="(max-width:640px), (min-width:901px)" srcset="../assets/vehicle-trafic-sm.avif?v=2" type="image/avif"><source media="(max-width:640px), (min-width:901px)" srcset="../assets/vehicle-trafic-sm.webp?v=2" type="image/webp"><source srcset="../assets/vehicle-trafic.avif?v=2" type="image/avif"><source srcset="../assets/vehicle-trafic.webp?v=2" type="image/webp"><img src="../assets/vehicle-trafic.webp?v=2" alt="Vit Renault Trafic van för större grupptransfers från Split" width="1600" height="900" loading="lazy" decoding="async"></picture></div>
         <div class="fleet-body">
-          <span class="fleet-class">Vit &middot; Grupptransfer</span>
+          <span class="fleet-class">Vit · Grupptransfer</span>
           <h3>Van</h3>
           <p class="fleet-model">Renault Trafic eller likvärdig</p>
           <div class="fleet-spec-icons">
             <span class="fleet-spec-icon"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="8" r="3.4" stroke="currentColor" stroke-width="1.6"/><path d="M5 20c0-4 3-6.5 7-6.5s7 2.5 7 6.5" stroke="currentColor" stroke-width="1.6"/></svg>1–8</span>
-            <span class="fleet-spec-icon"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="6" y="8" width="12" height="12" rx="1.5" stroke="currentColor" stroke-width="1.6"/><path d="M9 8V6a3 3 0 0 1 6 0v2" stroke="currentColor" stroke-width="1.6"/></svg>8</span>
             <span class="fleet-spec-icon"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 3v18M4.5 7.5l15 9M19.5 7.5l-15 9" stroke="currentColor" stroke-width="1.6"/></svg>AC</span>
           </div>
-          <p class="fleet-sub">Byggd för grupper: bröllopssällskap, team och större familjer som reser tillsammans med mycket bagage.</p>
-          <a href="https://wa.me/385917856056" target="_blank" rel="noopener" class="btn btn-outline btn-block">Chatta på WhatsApp</a>
+          <p class="fleet-sub">Upp till 8 passagerare. Luftkonditionering och wifi för passagerare, med lite mer bagageutrymme än V-Class. Bilbarnstolar ingår utan kostnad på begäran.</p>
+          <a href="index.html#booking" class="btn btn-outline btn-block">Se pris och boka</a>
         </div>
       </div>
     </div>
@@ -296,23 +387,18 @@
     <div class="review-stat reveal">
       <span class="review-stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
       <span class="review-score">5.0 <span class="review-count">baserat på 40+ Google-recensioner</span></span>
-      <a href="https://maps.app.goo.gl/Uxt5aKhvFQ8sofAFA" target="_blank" rel="noopener" class="review-link">Läs våra Google-recensioner &rarr;</a>
+      <a href="https://maps.app.goo.gl/Uxt5aKhvFQ8sofAFA" target="_blank" rel="noopener" class="review-link">Läs våra Google-recensioner →</a>
     </div>
-    <div class="testi-grid">
+    <div class="testi-grid testi-grid--2">
       <div class="testi-card reveal">
         <div class="testi-stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-        <p>&ldquo;Ivan was so friendly and helpful. We were travelling with our little 9 month old and he really helped us and made sure all was ok. Gave us great recommendations too!&rdquo;</p>
-        <cite>Fiona Maher, Google-recension</cite>
+        <p>“Great experience. Arrived ahead of time and charged a fair price to the airport. Plenty of space in the car for our luggage and got to the airport in time.”</p>
+        <cite>Karen Holland, Google Local Guide</cite>
       </div>
       <div class="testi-card reveal">
         <div class="testi-stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-        <p>&ldquo;Ivan is an excellent driver and I would highly recommend him for your driving needs. He is safe, intuitive, friendly, helpful. His car is clean, smoke free, and he was early for pick up time.&rdquo;</p>
-        <cite>Ben Huffman, Google-recension</cite>
-      </div>
-      <div class="testi-card reveal">
-        <div class="testi-stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-        <p>&ldquo;I recommend, we were late for our plane and he helped us a lot! Nice drive and kind man. Thank you.&rdquo;</p>
-        <cite>Chaneze B., Google-recension</cite>
+        <p>“Excellent transfer service: the driver was professional, friendly and punctual, and the journey was smooth and comfortable. Communication was great throughout.”</p>
+        <cite>Zacker Zap, Google-recension</cite>
       </div>
     </div>
     <div class="carousel-dots" id="testi-dots"></div>
@@ -325,43 +411,35 @@
     <div class="faq-list">
       <details class="faq-item reveal">
         <summary><h3>Hur mycket kostar en taxi från Split flygplats?</h3></summary>
-        <p>Våra förbokade privata transfers från Split flygplats kostar från <span data-price="split:skoda">€45</span> per fordon för en sedan (upp till 4 passagerare) och <span data-price="split:trafic">€60</span> för en van (upp till 8 passagerare). Slutpriset beror på resmål och fordon: du ser det i bokningsformuläret, eller så bekräftar vi det på WhatsApp eller per telefon före resan. Bränsle, vägavgifter och mottagande på flygplatsen ingår, utan dolda avgifter. Taxibilarna i taxikön på flygplatsen är något annat: de kör på taxameter, så priset blir känt först när resan är slut. För en jämförelse, se vår guide till <a href="blog/split-airport-taxi-prices.html">taxipriser på Split flygplats</a>.</p>
+        <p>Priset beror på ditt resmål och vilket fordon du väljer, och bokningsformuläret visar det innan du skickar din förfrågan. Till Splits centrum eller färjehamnen börjar det fasta priset på <span data-price="split:skoda">€45</span> för en sedan (upp till 4 passagerare) och <span data-price="split:trafic">€60</span> för en van (Mercedes-Benz V-Class upp till 7, Renault Trafic upp till 8 passagerare). Vägavgifter, bränsle och mottagande i ankomsthallen ingår. Vad en taxi i taxikön på flygplatsen kostar beror på taxibolagets taxa eller taxameter, så fråga föraren innan ni åker. Typiska priser hittar du i vår <a href="blog/split-airport-taxi-prices.html">guide till taxipriser från Split flygplats</a>.</p>
       </details>
       <details class="faq-item reveal">
-        <summary><h3>Var lämnar chauffören av mig?</h3></summary>
-        <p>Där du vill: på adressen till ditt boende eller hotell, i centrum av den ort du väljer eller på en annan adress du anger. På sommaren kan det alltid bli förseningar i trafiken, så räkna med lite extra tid.</p>
+        <summary><h3>Vad är skillnaden mellan en förbokad taxi och taxikön på flygplatsen?</h3></summary>
+        <p>Med en förbokad transfer ser du priset och väljer fordon före resan, din förare följer ditt flyg och möter dig på flygplatsen, och din bokning bekräftas via e-post. I taxikön tar du en ledig taxi när du har landat, utan att boka, och priset beror på taxibolagets taxa eller taxameter. Vilket som är bäst beror på hur mycket du vill ordna i förväg. Se <a href="#taxi-vs-rank">jämförelsen ovan</a>.</p>
       </details>
       <details class="faq-item reveal">
-        <summary><h3>Hur lång tid tar det från Split flygplats till Splits centrum?</h3></summary>
-        <p>Resan från Split flygplats till Splits centrum tar cirka 25&ndash;30 minuter under normala trafikförhållanden.</p>
+        <summary><h3>Är transfern privat eller delad?</h3></summary>
+        <p>Privat. Fordonet bokas bara för dig och ditt sällskap, inte som en delad shuttle, och föraren kör dig direkt till din adress.</p>
       </details>
       <details class="faq-item reveal">
-        <summary><h3>Kan ni köra mig från Split flygplats till gamla stan eller färjehamnen?</h3></summary>
-        <p>Ja. Båda ligger i centrum, ungefär 25–30 minuter från flygplatsen. Stora delar av gamla stan är bilfria, så din chaufför stannar vid den närmaste punkt en bil kan nå och du går sista biten. Skriv till oss på WhatsApp så bekräftar vi det fasta priset.</p>
+        <summary><h3>Är priset per person eller per fordon?</h3></summary>
+        <p>Per fordon. Det fasta priset gäller hela fordonet, så en fullsatt bil kostar lika mycket som att resa ensam. Det inkluderar chaufför, bränsle, vägavgifter, mottagande i ankomsthallen och bilbarnstolar på begäran. En returresa som bokas tillsammans med utresan ger automatiskt 5% rabatt. Extra stopp eller väntetid utöver det som ingår kan debiteras extra, och vi meddelar alltid beloppet i förväg.</p>
       </details>
       <details class="faq-item reveal">
-        <summary><h3>Erbjuder ni transfer till Trogir, Omiš, Makarska och andra kuststäder?</h3></summary>
-        <p>Ja. Vi kör privata transfers till fast pris från Split flygplats till Trogir, Omiš, Makarska, Šibenik, Zadar, Novalja och alla andra större städer längs den dalmatiska kusten.</p>
+        <summary><h3>Måste jag betala handpenning?</h3></summary>
+        <p>Nej. Du behöver varken konto eller handpenning för att boka. Om du inte har avtalat ett annat betalningssätt i förväg betalar du chauffören på resdagen, med kort eller kontant.</p>
       </details>
       <details class="faq-item reveal">
-        <summary><h3>Är priset verkligen fast, utan dolda avgifter?</h3></summary>
-        <p>Ja. Priset avtalas innan du reser, baserat på fordonsklass istället för taxameter, och inkluderar redan vägavgifter, bränsle och mottagande vid ankomst.</p>
+        <summary><h3>Hur får jag bekräftelse på min bokning?</h3></summary>
+        <p>När du skickar bokningsformuläret skickar du en bokningsförfrågan till oss. Din bokning är bekräftad när du får vårt bekräftelsemejl med upphämtningsdetaljerna, så kontrollera att din e-postadress stämmer. Om du inte får något mejl, kontakta oss via WhatsApp, telefon eller info@airportsplittransfer.com.</p>
       </details>
       <details class="faq-item reveal">
         <summary><h3>Vad händer om mitt flyg blir försenat?</h3></summary>
-        <p>Vi följer ditt flygnummer i realtid, så din förare anpassar upphämtningen automatiskt. Det tillkommer ingen extra kostnad vid flygförseningar: på flygplatsen är de första 60 minuterna efter landning gratis, och vid upphämtning från en adress väntar föraren upp till 15 minuter efter den bokade tiden.</p>
+        <p>Om du anger ditt flightnummer följer vi ditt flyg och anpassar upphämtningen efter den faktiska landningstiden. Flygförseningar debiteras inte extra, och de första 60 minuterna efter landning är utan väntetidsavgift. Vid upphämtning från en adress väntar föraren upp till 15 minuter efter den bokade tiden.</p>
       </details>
       <details class="faq-item reveal">
-        <summary><h3>Kan jag boka en returresa från mitt hotell till Split flygplats?</h3></summary>
-        <p>Ja, välj "Retur" vid bokning för att schemalägga båda resorna tillsammans. 5 % rabatt på returtransfer.</p>
-      </details>
-      <details class="faq-item reveal">
-        <summary><h3>Vilka fordon finns tillgängliga för transfer från Split flygplats?</h3></summary>
-        <p>Vi erbjuder en Škoda Superb sedan (1–4 passagerare), en Mercedes-Benz V-Class (1–7 passagerare) och en Renault Trafic (1–8 passagerare), alla till fast pris per fordon.</p>
-      </details>
-      <details class="faq-item reveal">
-        <summary><h3>Hur bokar jag en taxi från Split flygplats?</h3></summary>
-        <p>Skriv till oss på WhatsApp eller ring och uppge upphämtningsplats, destination, datum, tid och antal passagerare. Vi svarar inom några minuter och bekräftar ett fast pris före resan. Inget konto eller ingen deposition krävs för att reservera.</p>
+        <summary><h3>Hur lång tid tar det från Split flygplats till Splits centrum?</h3></summary>
+        <p>Cirka 30 minuter i normal trafik. I sommartrafik kan det ta längre tid, upp till ungefär 45 minuter till färjehamnen, så räkna med extra tid. Stora delar av gamla stan är gågata, så föraren stannar vid närmaste punkt som en bil kan nå och du går det sista stycket. Se <a href="destinations/split.html">sidan för rutten till Split</a> för mer information.</p>
       </details>
     </div>
   </div>
@@ -370,17 +448,17 @@
 <section id="booking" style="padding-bottom:92px; scroll-margin-top:100px;">
   <div class="wrap">
     <div class="section-head center reveal">
-      <div class="eyebrow">Taxi direkt</div>
-      <h2>Beställ din taxi från Split flygplats</h2>
-      <p>Skriv till oss på WhatsApp eller ring. Vi svarar inom några minuter och bekräftar det fasta priset före resan.</p>
+      <div class="eyebrow">Boka Din Transfer</div>
+      <h2>Boka din taxi från Split flygplats</h2>
+      <p>Ange din resa i bokningsformuläret och se ditt fasta pris innan du skickar din förfrågan. Har du frågor först? Skriv eller ring oss.</p>
       <div class="hero-actions" style="justify-content:center; margin-top:24px;">
-      <a href="https://wa.me/385917856056" target="_blank" rel="noopener" class="btn btn-gold btn-hero"><span class="btn-icon"><svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M17.6 6.3A8.9 8.9 0 0 0 12 4a9 9 0 0 0-7.8 13.4L3 21l3.7-1.2A9 9 0 0 0 12 21a9 9 0 0 0 5.6-14.7ZM12 19.5a7.4 7.4 0 0 1-3.8-1l-.3-.2-2.3.7.7-2.2-.2-.3A7.5 7.5 0 1 1 19.5 12 7.4 7.4 0 0 1 12 19.5Zm4.1-5.6c-.2-.1-1.3-.7-1.5-.7s-.4-.1-.5.1-.5.7-.6.8-.2.2-.4.1a6.1 6.1 0 0 1-1.8-1.1 6.8 6.8 0 0 1-1.2-1.5c-.1-.2 0-.3.1-.4l.3-.4.2-.3a.5.5 0 0 0 0-.4c0-.1-.5-1.3-.7-1.7s-.4-.4-.5-.4h-.5a.9.9 0 0 0-.6.3 2.7 2.7 0 0 0-.9 2.1 4.8 4.8 0 0 0 1 2.5 10.9 10.9 0 0 0 4.2 3.7c.6.2 1 .4 1.4.5a3.4 3.4 0 0 0 1.5.1 2.5 2.5 0 0 0 1.6-1.1 1.9 1.9 0 0 0 .1-1.1c-.1-.1-.2-.2-.4-.3Z"/></svg></span>Chatta på WhatsApp</a>
+      <a href="index.html#booking" class="btn btn-gold btn-hero">Se pris och boka online</a>
+      <a href="https://wa.me/385917856056" target="_blank" rel="noopener" class="btn btn-outline btn-hero"><span class="btn-icon"><svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M17.6 6.3A8.9 8.9 0 0 0 12 4a9 9 0 0 0-7.8 13.4L3 21l3.7-1.2A9 9 0 0 0 12 21a9 9 0 0 0 5.6-14.7ZM12 19.5a7.4 7.4 0 0 1-3.8-1l-.3-.2-2.3.7.7-2.2-.2-.3A7.5 7.5 0 1 1 19.5 12 7.4 7.4 0 0 1 12 19.5Zm4.1-5.6c-.2-.1-1.3-.7-1.5-.7s-.4-.1-.5.1-.5.7-.6.8-.2.2-.4.1a6.1 6.1 0 0 1-1.8-1.1 6.8 6.8 0 0 1-1.2-1.5c-.1-.2 0-.3.1-.4l.3-.4.2-.3a.5.5 0 0 0 0-.4c0-.1-.5-1.3-.7-1.7s-.4-.4-.5-.4h-.5a.9.9 0 0 0-.6.3 2.7 2.7 0 0 0-.9 2.1 4.8 4.8 0 0 0 1 2.5 10.9 10.9 0 0 0 4.2 3.7c.6.2 1 .4 1.4.5a3.4 3.4 0 0 0 1.5.1 2.5 2.5 0 0 0 1.6-1.1 1.9 1.9 0 0 0 .1-1.1c-.1-.1-.2-.2-.4-.3Z"/></svg></span>Chatta på WhatsApp</a>
       <a href="tel:+385917856056" class="btn btn-outline btn-hero"><span class="btn-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>Ring nu</a>
       </div>
     </div>
   </div>
 </section>
-
 </main>
 <div class="wa-banner">
   <div class="wa-banner-inner">
